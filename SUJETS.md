@@ -77,7 +77,7 @@ Genre préféré : faits surprenants et intemporels. Pas d'actualité, sauf exce
 | 70 | À quoi sert la mini-poche de ton jean | Histoire | poche à montre de gousset, Levi's 1873, rivets | publié le 8 déc. (ep065) |
 | 71 | Le paradoxe de l'amitié : tes amis ont plus d'amis que toi | Maths | Scott Feld 1991, biais d'échantillonnage | publié le 9 déc. (ep066) |
 | 72 | Pourquoi un billet survit à la machine à laver | Argent | billets en euros en fibres de coton, durée de vie (BCE) | programmé (10 déc. 18 h, ep067) |
-| 73 | Pourquoi la vitesse d'un bateau se compte en nœuds | Mer | loch à bateau et corde à nœuds, 1 nœud = 1 mille marin par heure = 1 852 m/h | à faire |
+| 73 | Pourquoi la vitesse d'un bateau se compte en nœuds | Mer | loch à bateau et corde à nœuds, 1 nœud = 1 mille marin par heure = 1 852 m/h | programmé (11 déc. 18 h, ep068) |
 | 74 | Pourquoi les flamants sont roses | Science | caroténoïdes des crevettes et algues, poussins gris | à faire |
 | 75 | L'effet Zeigarnik : tu retiens mieux ce qui n'est pas fini | Psychologie | Bluma Zeigarnik 1927, séries télé, réplications mitigées à nuancer | à faire |
 | 76 | Pourquoi il faut mélanger 7 fois un jeu de cartes | Maths | Bayer et Diaconis 1992, mélange à l'américaine | à faire |
