@@ -1,0 +1,27 @@
+# Clipping Content Rewards : notes de fonctionnement
+
+Compte Content Rewards : scepdefi@gmail.com (connexion par code à 6 chiffres envoyé par email, pas de mot de passe).
+Comptes reliés : TikTok @sous.la.surface35, Instagram @souslasurface1min. Publication via Metricool (blogId 7503487).
+Session navigateur : `/root/.cr/state.json` dans le conteneur ; copie dans le Google Drive du propriétaire
+(fichier `clipping-content-rewards-session.json`). Ne jamais la mettre dans ce dépôt (il est public).
+
+## Cycle d'un clip
+1. Monter le clip (`clip.py` pour de la voix, `montage.py` pour des images de jeu), le pousser dans `clips/`.
+2. Programmer sur TikTok via Metricool (lien raw GitHub), légende conforme au brief de la campagne.
+3. Après publication : lien public via `getScheduledPosts`, puis dans les 30 minutes
+   `cd /root/.cr && NODE_PATH=$(npm root -g) node submit.js <id campagne> "<lien TikTok>"` (copie des scripts dans `clipping/cr/`).
+
+## Rythme voulu par le propriétaire
+Un clip par heure de 9 h à 23 h (Europe/Paris), campagnes variées. La vidéo quotidienne de 18 h continue à part.
+
+## Campagnes
+| Campagne | Id | État |
+|---|---|---|
+| Spyro: A Realm Beyond | c984f91a-b831-4be3-a2f6-fb50def82e1c | active. Légende en anglais, `@spyro`, `#Ad` premier hashtag seul sur sa ligne, 3 hashtags de plus au maximum, son d'origine, pas de logo ni de voix IA, 5 posts max de la même vidéo. Source : /root/clips/spyro/src1080.mp4 (bande-annonce 1 min 35, Frame.io f.io/XkzdFnhf) |
+| Seb clipping | d71362ee-… | rejointe, écartée (lien en bio, réponses aux messages privés) |
+| GTA Clips ArthurTV | 6e9ca548-… | rejointe, bloquée : vidéos YouTube avec limite d'âge (connexion exigée) |
+| Dune, Atomic Heart, Cloud Girl, Samsung, Mumford, Gurudev, Freecash | | exigent une audience États-Unis / Tier 1 : écartées pour un compte français |
+| NBA France (ClipHaus) | 214bf1e1-be34-4cb0-be20-2fff2e2c9c35 | à étudier : règles sur Notion (site bloqué ici) |
+| Reddit Reviews | 2b32d783-7b45-40ac-b7aa-127f000e09fa | possible (toute page), sources f.io/AXAPZf0j, règles strictes (flouter marques et pseudos) |
+
+Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste des ids dans `/root/.cr/ids.txt`, script `joinall.js`).
