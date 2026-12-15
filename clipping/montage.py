@@ -29,10 +29,20 @@ def render(src, plan, outdir):
                      f"borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y={y}-text_h")
         if m.get('ass'):   # sous-titres déjà préparés (fichier .ass calé sur le début du clip)
             draw += f",ass={m['ass']}"
-        fc = (f"[0:v]split=2[a][b];"
-              f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:4,eq=brightness=-0.12[bg];"
-              f"[b]scale=-2:{FH},crop={W}:{FH}[fg];"
-              f"[bg][fg]overlay=0:{y0}{draw},fps=30,format=yuv420p[v]")
+        dur = m['end'] - m['start']
+        if m.get('cta'):   # appel à l'action affiché sur les dernières secondes (exigé par certains briefs)
+            t0 = dur - m.get('cta_dur', 3.0)
+            draw += (f",drawbox=x=60:y=1330:w={W - 120}:h=150:color=black@0.75:t=fill:enable='gte(t,{t0})'"
+                     f",drawtext=fontfile={FONT}:text='{esc(m['cta'])}':fontsize=54:fontcolor=white:"
+                     f"x=(w-text_w)/2:y=1405-text_h/2:enable='gte(t,{t0})'")
+        if m.get('layout') == 'full':   # source déjà verticale : plein écran, texte d'accroche posé dessus
+            draw_full = draw.replace(f"y={y0 - 60}", "y=330").replace(f"y={y0 - 60 - 92}", "y=238")
+            fc = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}{draw_full},fps=30,format=yuv420p[v]")
+        else:
+            fc = (f"[0:v]split=2[a][b];"
+                  f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:4,eq=brightness=-0.12[bg];"
+                  f"[b]scale=-2:{FH},crop={W}:{FH}[fg];"
+                  f"[bg][fg]overlay=0:{y0}{draw},fps=30,format=yuv420p[v]")
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(m['start']), '-to', str(m['end']), '-i', src,
                         '-filter_complex', fc, '-map', '[v]', '-map', '0:a',
                         '-af', f"afade=t=in:d=0.15,afade=t=out:st={m['end'] - m['start'] - 0.3}:d=0.3",
