@@ -21,7 +21,11 @@ Un clip par heure de 9 h à 23 h (Europe/Paris), campagnes variées. La vidéo q
 | Seb clipping | d71362ee-… | rejointe, écartée (lien en bio, réponses aux messages privés) |
 | GTA Clips ArthurTV | 6e9ca548-… | rejointe, bloquée : vidéos YouTube avec limite d'âge (connexion exigée) |
 | Dune, Atomic Heart, Cloud Girl, Samsung, Mumford, Gurudev, Freecash | | exigent une audience États-Unis / Tier 1 : écartées pour un compte français |
-| NBA France (ClipHaus) | 214bf1e1-be34-4cb0-be20-2fff2e2c9c35 | à étudier : règles sur Notion (site bloqué ici) |
+| NBA France (ClipHaus, Prime Video Sport) | 214bf1e1-be34-4cb0-be20-2fff2e2c9c35 | active, la mieux adaptée. Contenu en français, 50 % de vues France et 2 000 vues minimum par post. Légende : `@primevideosportfr` + `#NBA #PrimeVideo #PrimeVideoSport #ad` + appel à l'action en français (« Retrouvez la NBA sur Prime Video. »), aussi affiché dans le clip. Interdits : paris, insultes, bagarres ou blessures en sujet, voix IA, musique ajoutée, repost brut, contexte inventé. Sources : 30 résumés de 10 min (verticaux, commentaire français) listés dans /root/clips/nba/index.tsv (API clipro.tv), brief dans /root/clips/briefs/nba.txt. Montage : `montage.py` avec `layout: full` et `cta`. Accroches tirées du commentaire transcrit (noms à corriger à la main : Wembanyama, Tatum, Castle, Spurs). Fait : résumé n°13 (Celtics-Spurs), 7 clips. |
 | Reddit Reviews | 2b32d783-7b45-40ac-b7aa-127f000e09fa | possible (toute page), sources f.io/AXAPZf0j, règles strictes (flouter marques et pseudos) |
 
 Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste des ids dans `/root/.cr/ids.txt`, script `joinall.js`).
+
+## File programmée
+- 15 déc. : Spyro 01 (20 h 19, soumis), 02 (21 h, soumis), 03 (22 h), 04 (23 h).
+- 16 déc. : NBA Celtics-Spurs 01 à 07, de 9 h à 15 h. Reste à remplir 16 h à 23 h.
