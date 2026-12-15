@@ -28,4 +28,5 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 
 ## File programmée
 - 15 déc. : Spyro 01 (20 h 19, soumis), 02 (21 h, soumis), 03 (22 h), 04 (23 h).
-- 16 déc. : NBA Celtics-Spurs 01 à 07, de 9 h à 15 h. Reste à remplir 16 h à 23 h.
+- 16 déc. : NBA Celtics-Spurs 01 à 07 de 9 h à 15 h, NBA Spurs-Lakers 01 à 08 de 16 h à 23 h (18 h 30 au lieu de 18 h, à cause de la vidéo quotidienne). Résumés déjà utilisés : n°13 et n°1 de index.tsv.
+- À chaque réveil (heure + 4 min) : lien via getScheduledPosts, puis `node submit.js 214bf1e1-be34-4cb0-be20-2fff2e2c9c35 <lien>`.
