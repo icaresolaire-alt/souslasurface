@@ -32,3 +32,7 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - À chaque réveil (heure + 4 min) : lien via getScheduledPosts, puis `node submit.js 214bf1e1-be34-4cb0-be20-2fff2e2c9c35 <lien>`.
 - 16 déc., en plus : GTA 01, 02, 03 à 12 h 45, 15 h 45 et 20 h 45. Le réveil de l'heure suivante (13 h 04, 16 h 04, 21 h 04) doit aussi soumettre ce clip GTA, sur la campagne GTA.
 - Règle générale à chaque réveil : soumettre tous les posts publiés depuis moins de 30 minutes, chacun sur sa campagne (reconnaissable à la mention dans la légende).
+
+## Incidents
+- 15 déc. 23 h : Spyro 04 publié par Metricool (statut « AWAITING_CONFIRMATION », id 7719654990704281622) mais invisible publiquement sur TikTok pendant plus de 30 min (page : statusCode 10204). Content Rewards a répondu « We couldn't read that from the platform » : clip non soumis, fenêtre perdue. Cause probable : mise en examen par TikTok après 4 clips proches en 3 heures. À chaque réveil, si la soumission échoue ainsi, réessayer toutes les 3 minutes jusqu'à la fin des 30 minutes, puis prévenir le propriétaire.
+- `submit.js` attend maintenant la fin de « Submitting… » et affiche la réponse du serveur (ligne NET … /api/submission/submissions).
