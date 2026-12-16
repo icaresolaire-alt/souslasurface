@@ -3,7 +3,9 @@
 ## COMPTES (depuis le 16 déc.)
 - **Sous la Surface** (TikTok @sous.la.surface35, marque Metricool 7503487) : français, NBA France + vidéo quotidienne Sous la Surface.
 - **Replay Rush** (TikTok @replay.rush11, marque Metricool **8968881**) : 100 % anglais, GTA (ArthurTV), jeux vidéo et campagnes anglophones.
-  **Au maximum dès le départ (décision du propriétaire, 16 déc.)** : 14 clips par jour, grille 09:05 à 22:05 toutes les heures + 23:05. Ne jamais poster le même clip sur les deux comptes (interdit par les campagnes).
+  **Au maximum dès le départ (décision du propriétaire, 16 déc.)** : 14 clips par jour.
+  Grille Replay Rush à partir du 18 déc. (heures américaines, validé par le propriétaire) : 14:05, 15:05, 16:05, 17:05, 18:05, 19:05, 20:05, 21:05, 22:05, 23:05, 00:05, 01:05, 02:05, 03:05 (heure de Paris).
+  Le 17 déc. reste sur l'ancienne grille (9:05 et 17:00 déjà programmés + créneaux libres). Ne jamais poster le même clip sur les deux comptes (interdit par les campagnes).
 - Les deux comptes sont reliés à Content Rewards : autosubmit.js trouve le post quel que soit le compte.
 - Chaque compte a sa propre limite TikTok de 15 posts / 24 h.
 
@@ -34,7 +36,8 @@ de la grille (draft=false + nouvelle date) avant d'en fabriquer de nouveaux. Le 
    - Alterner les campagnes, jamais deux clips du même match d'affilée si possible.
    - Pousser les mp4 dans clips/ (git pull --rebase avant, la tâche Sous la Surface pousse aussi), puis programmer avec le lien raw **par identifiant de commit** (`raw.githubusercontent.com/icaresolaire-alt/souslasurface/<sha>/clips/...`) : le lien `main` renvoie 404 quelques minutes après un push. Vérifier 200.
    - Transcription : modèle `small` (~9 min par résumé de 10 min), en avant-plan : les tâches de fond sont coupées à la fin de chaque réponse.
-3. **Contrôle qualité** : regarder une planche d'images de chaque clip avant de programmer.
+3. **Accroche** (validé le 16 déc.) : le clip démarre sur le moment fort, ou montre 1 s du moment fort avant de remonter ; titre à l'écran précis (nom, chiffre, lieu).
+4. **Contrôle qualité** : regarder une planche d'images de chaque clip avant de programmer.
 4. **Reprogrammer le réveil suivant** (send_later, +30 min) si aucun n'existe déjà. Sans ça, la boucle s'arrête.
 5. Tenir à jour la liste des sources utilisées dans NOTES.md.
 
