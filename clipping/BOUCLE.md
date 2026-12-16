@@ -1,5 +1,12 @@
 # Boucle de clipping (demande du propriétaire, 16 déc. : « passer les journées à clipper »)
 
+## COMPTES (depuis le 16 déc.)
+- **Sous la Surface** (TikTok @sous.la.surface35, marque Metricool 7503487) : français, NBA France + vidéo quotidienne Sous la Surface.
+- **Replay Rush** (TikTok @replay.rush11, marque Metricool **8968881**) : 100 % anglais, GTA (ArthurTV), jeux vidéo et campagnes anglophones.
+  Compte neuf : monter progressivement (3 à 5 clips/jour la première semaine, puis vers 13). Ne jamais poster le même clip sur les deux comptes (interdit par les campagnes).
+- Les deux comptes sont reliés à Content Rewards : autosubmit.js trouve le post quel que soit le compte.
+- Chaque compte a sa propre limite TikTok de 15 posts / 24 h.
+
 ## LIMITE TIKTOK (découverte le 16 déc. à 15 h)
 TikTok refuse les publications via l'API au-delà de **15 posts par 24 heures glissantes** sur le compte, vidéo Sous la Surface comprise
 (erreur Metricool : « too many posts via OpenAPI in the last 24 hours »). Un post refusé ne part pas du tout.

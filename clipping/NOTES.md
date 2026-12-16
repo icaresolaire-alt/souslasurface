@@ -48,3 +48,4 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - 17 déc. : 9 h, 10 h, 11 h, 12 h = Hawks-76ers (résumé n°7). Reste 12 h 30 à 23 h.
 - 16 déc. 15 h : limite TikTok atteinte (15 posts / 24 h). Clip de 15 h perdu. Réorganisation : SLS déplacée à 18 h 10, clips du soir gardés à 21 h 05, 22 h 05, 23 h 10, 13 autres clips passés en brouillon.
 - 17 déc. programmés : 09:05, 10:05, 11:05, 12:05 (Hawks-76ers), 12:35, 13:05, 13:35, 14:35 (Pistons-Celtics). Libres : 12:50, 14:05, 21:05, 22:05, 23:10 -> prendre dans les brouillons.
+- 16 déc. : Replay Rush créé. GTA 02 (course à pied) à 17 h et GTA 03 (coffre) à 20 h sur Replay Rush ; les brouillons GTA sur Sous la Surface sont marqués DOUBLON (ne pas publier). Soumissions : réveils 17 h 04 et 20 h 04, campagne GTA.
