@@ -79,3 +79,9 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - GTA 21 tonneau en avion 21:05 (471744657), GTA 22 saut raté 22:05 (471744701), GTA 23 jet-ski 23:05 (471744748).
 - Épisode 2 utilisé en plus : 1916, 5482, 11426.
 - Le 17 déc. Replay Rush a ses 14 créneaux (9:05 à 23:05). Prochaine étape : grille du 18 (heures US), à partir de l'épisode 3 (ncSPywrEi8M).
+
+## 16 déc., 21 h 50 : Replay Rush 18 déc. commencé (épisode 3)
+- Épisode 3 = youtube.com/watch?v=ncSPywrEi8M, sous-titres dans /root/clips/gta/ep3.segs.json.
+- GTA 24 hélico + alligator 14:05 (471827130), GTA 25 évasion 1 % 15:05 (471827198), GTA 26 camionnette de plombier 16:05 (471827248).
+- Épisode 3 utilisé : 7020-7078, 7248-7312, 7384-7444 s.
+- Attention : le caractère % casse le titre à l'écran (drawtext) ; écrire « PERCENT ».
