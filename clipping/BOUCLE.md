@@ -44,6 +44,10 @@ de la grille (draft=false + nouvelle date) avant d'en fabriquer de nouveaux. Le 
 Encodage GTA : `crf: 23, maxrate: '9M'` dans le plan (fichiers 10 à 25 Mo).
 Gros mots dans les sous-titres masqués (f**, s**).
 
+## Réglage TikTok des clips de campagne (décision du propriétaire, 16 déc.)
+Tous les NOUVEAUX clips de campagne : `"tiktokData": {"title": ..., "privacyOption": "PUBLIC_TO_EVERYONE", "commercialContentThirdParty": true}`
+(déclaration « contenu de marque tierce »). Ne pas modifier les posts déjà programmés avant cette décision.
+
 ## Garde-fous (règles des campagnes)
 - Jamais le même clip deux fois, jamais de repost brut : chaque clip = un moment différent.
 - NBA : pas de bagarre ni blessure en sujet, pas de paris, pas de musique ajoutée, scores exacts.
