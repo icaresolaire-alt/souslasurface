@@ -52,3 +52,8 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - 16 déc. Replay Rush : 17:00 GTA 02, 18:05 GTA 05 (Floride), 19:05 GTA 07 (grip), 20:00 GTA 03, 21:05 GTA 08 (roue), 22:05 GTA 09 (chaîne), 23:05 GTA 06 (panneaux). 17 déc. : 17:00 GTA 04 (hydravion). Moments utilisés dans l'épisode 1 : 1:17, 1:59, 2:19, 0:26, 0:13, 0:34, 2:15, 2:51. Prochains : épisode 2 (8zcR91-807w).
 - 16 déc. 17 h 30 : YouTube activé (chaîne @solaireicare4109, marque 7503487). Test : GTA 01 en Short (youtube.com/shorts/yMb3z0PIzB0), non soumissible (campagne GTA = TikTok seul). NBA : YouTube ajouté à 21:05, 22:05, 23:10 ce soir et aux 13 clips du 17 déc. (soumis par submit_all.js).
 - 16 déc. 17 h 17 : GTA 01 (police, Sous la Surface TikTok, 12 h 45) = 5 655 vues en 4 h 30 : meilleur clip à ce jour. Seuil GTA : 10 000 vues (15 $).
+
+## 16 déc., 17 h 50 : Replay Rush 17 déc. complété (matin)
+- GTA 11 requins 10:05 (471482561), GTA 12 hélicoptère 11:05 (471482605), GTA 13 crocodiles 12:05 (471482648), GTA 14 course 13:05 (471482785). Tous avec commercialContentThirdParty.
+- Épisode 2 utilisé : 54 s (marais), 75 s (requins), 123 s (hélicoptère), 159 s (crocodiles), 201 s (course).
+- Créneaux encore vides le 17 : 14:05, 15:05, 16:05, 18:05 à 23:05.
