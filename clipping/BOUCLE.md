@@ -51,6 +51,12 @@ Tous les NOUVEAUX clips de campagne : `"tiktokData": {"title": ..., "privacyOpti
 ## YouTube (GTA) : quota
 Si yt-dlp renvoie 429 / « Failed to extract any player response » : stand-by, un seul nouvel essai à chaque réveil horaire (décision du propriétaire). Ne jamais enchaîner les essais.
 
+## Hashtags (tendances Virlo du 14-15 déc. 2026, à revoir chaque semaine)
+- NBA (Sous la Surface) : obligatoires `#NBA #PrimeVideo #PrimeVideoSport #ad` + `#basketball #nbacup` (matchs de NBA Cup).
+- GTA (Replay Rush) : `#GTA6 #gta6gameplay #gta6clips #gaming #gamingontiktok` (+ `#funnygamingmoment` si le clip est drôle).
+- Spyro : `#Ad` seul sur sa ligne puis 3 hashtags au maximum (règle du brief).
+Uniquement des tags liés au contenu : les tags hors sujet sont du « bait posting » interdit par les campagnes.
+
 ## Garde-fous (règles des campagnes)
 - Jamais le même clip deux fois, jamais de repost brut : chaque clip = un moment différent.
 - NBA : pas de bagarre ni blessure en sujet, pas de paris, pas de musique ajoutée, scores exacts.
