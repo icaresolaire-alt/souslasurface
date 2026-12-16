@@ -48,6 +48,9 @@ Gros mots dans les sous-titres masqués (f**, s**).
 Tous les NOUVEAUX clips de campagne : `"tiktokData": {"title": ..., "privacyOption": "PUBLIC_TO_EVERYONE", "commercialContentThirdParty": true}`
 (déclaration « contenu de marque tierce »). Ne pas modifier les posts déjà programmés avant cette décision.
 
+## YouTube (GTA) : quota
+Si yt-dlp renvoie 429 / « Failed to extract any player response » : stand-by, un seul nouvel essai à chaque réveil horaire (décision du propriétaire). Ne jamais enchaîner les essais.
+
 ## Garde-fous (règles des campagnes)
 - Jamais le même clip deux fois, jamais de repost brut : chaque clip = un moment différent.
 - NBA : pas de bagarre ni blessure en sujet, pas de paris, pas de musique ajoutée, scores exacts.
