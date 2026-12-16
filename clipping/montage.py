@@ -46,7 +46,7 @@ def render(src, plan, outdir):
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(m['start']), '-to', str(m['end']), '-i', src,
                         '-filter_complex', fc, '-map', '[v]', '-map', '0:a',
                         '-af', f"afade=t=in:d=0.15,afade=t=out:st={m['end'] - m['start'] - 0.3}:d=0.3",
-                        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-c:a', 'aac', '-b:a', '192k', out], check=True)
+                        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(m.get('crf', 19)), '-maxrate', m.get('maxrate', '20M'), '-bufsize', '20M', '-c:a', 'aac', '-b:a', '192k', out], check=True)
         print('ok', out)
 
 
