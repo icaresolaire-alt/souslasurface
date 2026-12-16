@@ -80,3 +80,8 @@ Uniquement des tags liés au contenu : les tags hors sujet sont du « bait posti
 - NBA : pas de bagarre ni blessure en sujet, pas de paris, pas de musique ajoutée, scores exacts.
 - GTA : un vrai début-milieu-fin, pas de voix IA.
 - Si Content Rewards bloque les soumissions (trop de clips en attente), ou si les vues tombent à 0 plusieurs fois de suite : ralentir et prévenir le propriétaire.
+
+## YouTube Shorts : soumission par lien (16 déc.)
+Le compte YouTube relié sur Content Rewards (solaireicare4109) est souvent « unavailable, reason: quota » : les Shorts n'apparaissent alors pas dans candidate-videos et `submit_all.js` ne les voit pas.
+Après chaque Short publié : prendre `publicUrl` dans getScheduledPosts (Sous la Surface, réseau youtube) puis
+`cd /root/.cr && NODE_PATH=$(npm root -g) node submit_url.js <campagne> https://www.youtube.com/shorts/<id>` (vérifier `OK ... 201`). Testé : 201 pour 5cVDrTD4ub0.
