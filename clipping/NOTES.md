@@ -57,3 +57,9 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - GTA 11 requins 10:05 (471482561), GTA 12 hélicoptère 11:05 (471482605), GTA 13 crocodiles 12:05 (471482648), GTA 14 course 13:05 (471482785). Tous avec commercialContentThirdParty.
 - Épisode 2 utilisé : 54 s (marais), 75 s (requins), 123 s (hélicoptère), 159 s (crocodiles), 201 s (course).
 - Créneaux encore vides le 17 : 14:05, 15:05, 16:05, 18:05 à 23:05.
+
+## 16 déc., 18 h 50 : Replay Rush 17 déc., après-midi
+- Épisode 2 GTA = youtube.com/watch?v=8zcR91-807w (chaîne @ArthurTVPlays ; épisodes E3 à E7 aussi en ligne).
+- GTA 15 deux étoiles 14:05 (471573845), GTA 16 Corvette 15:05 (471573899), GTA 17 mort et argent perdu 16:05 (471573969). Épisode 2, de 38:30 à 42:08.
+- Le 18 h 30 NBA du réveil récurrent n'existe plus (passé en brouillon le 16 à 15 h) : rien à soumettre.
+- Restent vides le 17 : 18:05 à 23:05.
