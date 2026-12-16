@@ -11,6 +11,13 @@ Session navigateur : `/root/.cr/state.json` dans le conteneur ; copie dans le Go
 3. Après publication : lien public via `getScheduledPosts`, puis dans les 30 minutes
    `cd /root/.cr && NODE_PATH=$(npm root -g) node submit.js <id campagne> "<lien TikTok>"` (copie des scripts dans `clipping/cr/`).
 
+## Soumission : méthode à utiliser (depuis le 16 déc.)
+`cd /root/.cr && NODE_PATH=$(npm root -g) node autosubmit.js <id campagne> "<début de la légende>"`
+Le script demande à Content Rewards la liste des posts récents du compte (API candidate-videos), attend que le post apparaisse,
+le soumet, vérifie la réponse du serveur et réessaie chaque minute pendant 24 minutes. Il affiche `OK soumis`, `OK déjà soumis` ou `ECHEC …`.
+Plus besoin du lien Metricool. En cas d'ECHEC : prévenir le propriétaire tout de suite, avec le lien, tant qu'il reste du temps.
+Ne jamais terminer un réveil sans avoir vu `OK`.
+
 ## Rythme voulu par le propriétaire
 Un clip par heure de 9 h à 23 h (Europe/Paris), campagnes variées. La vidéo quotidienne de 18 h continue à part.
 
