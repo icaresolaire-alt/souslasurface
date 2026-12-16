@@ -3,7 +3,7 @@
 ## COMPTES (depuis le 16 déc.)
 - **Sous la Surface** (TikTok @sous.la.surface35, marque Metricool 7503487) : français, NBA France + vidéo quotidienne Sous la Surface.
 - **Replay Rush** (TikTok @replay.rush11, marque Metricool **8968881**) : 100 % anglais, GTA (ArthurTV), jeux vidéo et campagnes anglophones.
-  Compte neuf : monter progressivement (3 à 5 clips/jour la première semaine, puis vers 13). Ne jamais poster le même clip sur les deux comptes (interdit par les campagnes).
+  **Au maximum dès le départ (décision du propriétaire, 16 déc.)** : 14 clips par jour, grille 09:05 à 22:05 toutes les heures + 23:05. Ne jamais poster le même clip sur les deux comptes (interdit par les campagnes).
 - Les deux comptes sont reliés à Content Rewards : autosubmit.js trouve le post quel que soit le compte.
 - Chaque compte a sa propre limite TikTok de 15 posts / 24 h.
 
@@ -37,6 +37,12 @@ de la grille (draft=false + nouvelle date) avant d'en fabriquer de nouveaux. Le 
 3. **Contrôle qualité** : regarder une planche d'images de chaque clip avant de programmer.
 4. **Reprogrammer le réveil suivant** (send_later, +30 min) si aucun n'existe déjà. Sans ça, la boucle s'arrête.
 5. Tenir à jour la liste des sources utilisées dans NOTES.md.
+
+## Soumission générique (à préférer)
+`cd /root/.cr && NODE_PATH=$(npm root -g) node submit_all.js 20` : soumet chaque post « eligible » des deux comptes sur la bonne campagne
+(repérée par la mention : @primevideosportfr = NBA, @arthurtvlive = GTA, @spyro = Spyro), en réessayant chaque minute pendant 20 min.
+Encodage GTA : `crf: 23, maxrate: '9M'` dans le plan (fichiers 10 à 25 Mo).
+Gros mots dans les sous-titres masqués (f**, s**).
 
 ## Garde-fous (règles des campagnes)
 - Jamais le même clip deux fois, jamais de repost brut : chaque clip = un moment différent.
