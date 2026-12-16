@@ -35,7 +35,7 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 
 ## File programmée
 - 15 déc. : Spyro 01 (20 h 19, soumis), 02 (21 h, soumis), 03 (22 h), 04 (23 h).
-- 16 déc. : NBA Celtics-Spurs 01 à 07 de 9 h à 15 h, NBA Spurs-Lakers 01 à 08 de 16 h à 23 h (18 h 30 au lieu de 18 h, à cause de la vidéo quotidienne). Résumés déjà utilisés : n°13 et n°1 de index.tsv.
+- 16 déc. : NBA Celtics-Spurs 01 à 07 de 9 h à 15 h, NBA Spurs-Lakers 01 à 08 de 16 h à 23 h (18 h 30 au lieu de 18 h, à cause de la vidéo quotidienne). Résumés déjà utilisés : n°13, n°1, n°16 (Heat-Knicks, 4 clips). n°30 téléchargé, transcription en cours (/root/clips/nba/h30.*).
 - À chaque réveil (heure + 4 min) : lien via getScheduledPosts, puis `node submit.js 214bf1e1-be34-4cb0-be20-2fff2e2c9c35 <lien>`.
 - 16 déc., en plus : GTA 01, 02, 03 à 12 h 45, 15 h 45 et 20 h 45. Le réveil de l'heure suivante (13 h 04, 16 h 04, 21 h 04) doit aussi soumettre ce clip GTA, sur la campagne GTA.
 - Règle générale à chaque réveil : soumettre tous les posts publiés depuis moins de 30 minutes, chacun sur sa campagne (reconnaissable à la mention dans la légende).
@@ -43,3 +43,5 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 ## Incidents
 - 15 déc. 23 h : Spyro 04 non soumis par MA faute. Metricool affichait encore « AWAITING_CONFIRMATION » avec un identifiant provisoire (detailedStatus « Published:7719654990704281622 ») ; j'ai fabriqué le lien à partir de cet identifiant, alors que le vrai lien (publicUrl, id 7719655117753978134) n'est arrivé qu'après. La vidéo était publique. RÈGLE : n'utiliser que le champ `publicUrl` quand le statut est « PUBLISHED » ; tant qu'il n'y est pas, rappeler getScheduledPosts toutes les 2 minutes. Ne jamais construire un lien à partir de detailedStatus.
 - `submit.js` attend maintenant la fin de « Submitting… » et affiche la réponse du serveur (ligne NET … /api/submission/submissions).
+- 16 déc., créneaux de la demie : 12 h 30, 13 h 30, 14 h 30, 16 h 30 = Heat-Knicks 01 à 04. Restent à remplir : 17 h 30, 19 h 30, 20 h 30, 21 h 30, 22 h 30.
+- Langue : NBA en français (exigé : contenu FR + 50 % de vues France). GTA et Spyro en anglais.
