@@ -74,3 +74,8 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Ce soir SLS : 21:05 GTA roue (471735025), 22:05 NBA Indiana, 23:10 GTA chaîne en or (471735044). NBA Wemby dunk-contre et contre de Wemby passés en YouTube seul.
 - 17 déc. SLS : GTA bateau 09:05, requins 11:05, pêche-hélico 12:35, crocodiles 13:05, course 14:05, deux étoiles 21:05, Corvette 23:10. NBA Maxey, Hawks, dunk Detroit, Boston demi, Brunson, Bam, Toppin passés en YouTube seul.
 - 17 déc. Replay Rush : hydravion 17:00 et voiture-fusée 20:05 seulement ; panneaux, argent perdu, méduses, voleur poli en brouillon (réserve).
+
+## 16 déc., 20 h 47 : Replay Rush 17 déc. complet
+- GTA 21 tonneau en avion 21:05 (471744657), GTA 22 saut raté 22:05 (471744701), GTA 23 jet-ski 23:05 (471744748).
+- Épisode 2 utilisé en plus : 1916, 5482, 11426.
+- Le 17 déc. Replay Rush a ses 14 créneaux (9:05 à 23:05). Prochaine étape : grille du 18 (heures US), à partir de l'épisode 3 (ncSPywrEi8M).
