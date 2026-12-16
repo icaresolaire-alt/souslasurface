@@ -14,7 +14,8 @@ Volume à augmenter quand les premiers clips sont validés et si les vues ne s'e
      `layout: full` + `cta`, noms de joueurs corrigés à la main, légende avec @primevideosportfr et #NBA #PrimeVideo #PrimeVideoSport #ad.
    - GTA : moments suivants de la playlist (sous-titres auto, ep*.segs.json), 25 à 45 s, sous-titres, mention @arthurtvlive.
    - Alterner les campagnes, jamais deux clips du même match d'affilée si possible.
-   - Pousser les mp4 dans clips/, vérifier le lien raw (200), programmer.
+   - Pousser les mp4 dans clips/ (git pull --rebase avant, la tâche Sous la Surface pousse aussi), puis programmer avec le lien raw **par identifiant de commit** (`raw.githubusercontent.com/icaresolaire-alt/souslasurface/<sha>/clips/...`) : le lien `main` renvoie 404 quelques minutes après un push. Vérifier 200.
+   - Transcription : modèle `small` (~9 min par résumé de 10 min), en avant-plan : les tâches de fond sont coupées à la fin de chaque réponse.
 3. **Contrôle qualité** : regarder une planche d'images de chaque clip avant de programmer.
 4. **Reprogrammer le réveil suivant** (send_later, +30 min) si aucun n'existe déjà. Sans ça, la boucle s'arrête.
 5. Tenir à jour la liste des sources utilisées dans NOTES.md.

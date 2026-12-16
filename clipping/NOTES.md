@@ -45,3 +45,4 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - `submit.js` attend maintenant la fin de « Submitting… » et affiche la réponse du serveur (ligne NET … /api/submission/submissions).
 - 16 déc., créneaux de la demie : 12 h 30, 13 h 30, 14 h 30, 16 h 30 = Heat-Knicks 01 à 04. 17 h 30, 19 h 30, 20 h 30, 21 h 30, 22 h 30 = Pacers-Knicks 01 à 05. Journée du 16 complète (30 clips + 3 GTA). Prochaine étape : file du 17 déc.
 - Langue : NBA en français (exigé : contenu FR + 50 % de vues France). GTA et Spyro en anglais.
+- 17 déc. : 9 h, 10 h, 11 h, 12 h = Hawks-76ers (résumé n°7). Reste 12 h 30 à 23 h.
