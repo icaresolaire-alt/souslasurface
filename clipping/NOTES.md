@@ -85,3 +85,8 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - GTA 24 hélico + alligator 14:05 (471827130), GTA 25 évasion 1 % 15:05 (471827198), GTA 26 camionnette de plombier 16:05 (471827248).
 - Épisode 3 utilisé : 7020-7078, 7248-7312, 7384-7444 s.
 - Attention : le caractère % casse le titre à l'écran (drawtext) ; écrire « PERCENT ».
+
+## 16 déc., 22 h 48 : Replay Rush 18 déc. (suite)
+- GTA 27 si près du but 17:05 (471896677), GTA 28 PNJ aimbot 18:05 (471896742), GTA 29 trois étoiles 19:05 (471896800).
+- Épisode 3 utilisé en plus : 6916-6985, 11398-11447, 11598-11670.
+- 22 h 05 : NBA Indiana-Knicks soumis sur TikTok + Short YouTube _Ui5bAP70gs soumis par lien (201).
