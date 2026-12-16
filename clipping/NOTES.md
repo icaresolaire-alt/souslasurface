@@ -68,3 +68,9 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - GTA 18 méduses 18:05 (471653109), GTA 19 voleur poli 19:05 (471653207), GTA 20 voiture-fusée 20:05 (471653258).
 - Épisode 2 utilisé en plus : 1266 (téléchargé, écarté : rien d'utilisable), 2582, 3652, 4244.
 - Restent vides le 17 : 21:05, 22:05, 23:05.
+
+## 16 déc., 20 h 40 : GTA basculé sur Sous la Surface (demande du propriétaire)
+- Replay Rush : 4 clips publiés, 0 vue. Sous la Surface : GTA 01 à 12 000 vues. Décision : moitié GTA / moitié NBA sur Sous la Surface, Replay Rush à 2 clips par jour.
+- Ce soir SLS : 21:05 GTA roue (471735025), 22:05 NBA Indiana, 23:10 GTA chaîne en or (471735044). NBA Wemby dunk-contre et contre de Wemby passés en YouTube seul.
+- 17 déc. SLS : GTA bateau 09:05, requins 11:05, pêche-hélico 12:35, crocodiles 13:05, course 14:05, deux étoiles 21:05, Corvette 23:10. NBA Maxey, Hawks, dunk Detroit, Boston demi, Brunson, Bam, Toppin passés en YouTube seul.
+- 17 déc. Replay Rush : hydravion 17:00 et voiture-fusée 20:05 seulement ; panneaux, argent perdu, méduses, voleur poli en brouillon (réserve).

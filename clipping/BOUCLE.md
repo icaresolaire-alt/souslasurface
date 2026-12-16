@@ -1,5 +1,17 @@
 # Boucle de clipping (demande du propriétaire, 16 déc. : « passer les journées à clipper »)
 
+## NOUVELLE RÉPARTITION (décision du propriétaire, 16 déc. 20 h 40) : PRIORITAIRE sur la suite
+Replay Rush fait 0 vue (compte neuf), Sous la Surface marche (GTA 01 : 12 000 vues). Donc :
+- **Sous la Surface TikTok = moitié GTA, moitié NBA** sur sa grille de 13 créneaux :
+  GTA à 09:05, 11:05, 12:35, 13:05, 14:05, 21:05, 23:10 (7) ; NBA à 10:05, 12:05, 12:50, 13:35, 14:35, 22:05 (6).
+  Clips GTA : TikTok seul, légende anglaise avec @arthurtvlive, `commercialContentThirdParty: true`.
+  Clips NBA retirés de TikTok : gardés en YouTube Short seul (provider youtube) au même horaire, réutilisables plus tard sur TikTok Sous la Surface.
+- **Replay Rush = 2 clips GTA par jour seulement** (réchauffement du compte), le 17 déc. : 17:00 (hydravion) et 20:05 (voiture-fusée).
+  La grille Replay Rush de 14 clips par jour ci-dessous est suspendue.
+- Clips GTA de Replay Rush en réserve (brouillons, jamais publiés, utilisables sur Sous la Surface) : route/panneaux, mort et argent perdu, méduses, voleur poli.
+- Brouillons Replay Rush marqués « DOUBLON » = déjà déplacés sur Sous la Surface : ne jamais publier.
+- Total TikTok Sous la Surface inchangé : 13 clips + vidéo de 18 h = 14 sur 24 h glissantes.
+
 ## COMPTES (depuis le 16 déc.)
 - **Sous la Surface** (TikTok @sous.la.surface35, marque Metricool 7503487) : français, NBA France + vidéo quotidienne Sous la Surface.
 - **Replay Rush** (TikTok @replay.rush11, marque Metricool **8968881**) : 100 % anglais, GTA (ArthurTV), jeux vidéo et campagnes anglophones.
