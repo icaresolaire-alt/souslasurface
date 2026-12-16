@@ -63,3 +63,8 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - GTA 15 deux étoiles 14:05 (471573845), GTA 16 Corvette 15:05 (471573899), GTA 17 mort et argent perdu 16:05 (471573969). Épisode 2, de 38:30 à 42:08.
 - Le 18 h 30 NBA du réveil récurrent n'existe plus (passé en brouillon le 16 à 15 h) : rien à soumettre.
 - Restent vides le 17 : 18:05 à 23:05.
+
+## 16 déc., 19 h 45 : Replay Rush 17 déc., soirée
+- GTA 18 méduses 18:05 (471653109), GTA 19 voleur poli 19:05 (471653207), GTA 20 voiture-fusée 20:05 (471653258).
+- Épisode 2 utilisé en plus : 1266 (téléchargé, écarté : rien d'utilisable), 2582, 3652, 4244.
+- Restent vides le 17 : 21:05, 22:05, 23:05.
