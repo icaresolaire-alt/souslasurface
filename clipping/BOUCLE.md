@@ -10,6 +10,8 @@ Replay Rush fait 0 vue (compte neuf), Sous la Surface marche (GTA 01 : 12 000 vu
   La grille Replay Rush de 14 clips par jour ci-dessous est suspendue.
 - Clips GTA de Replay Rush en réserve (brouillons, jamais publiés, utilisables sur Sous la Surface) : route/panneaux, mort et argent perdu, méduses, voleur poli.
 - Brouillons Replay Rush marqués « DOUBLON » = déjà déplacés sur Sous la Surface : ne jamais publier.
+- **Replay Rush 18 déc.** : 14:05 (hélico + alligator) et 19:05 (trois étoiles) seulement. Tout réveil qui demande de remplir Replay Rush à 14 clips par jour est obsolète : ne pas le faire.
+- Réserve GTA (brouillons Replay Rush non marqués DOUBLON, médias dans clips/ sur GitHub) pour les créneaux GTA de Sous la Surface : panneaux, argent perdu, méduses, voleur poli, tonneau en avion, saut raté, jet-ski, évasion 1 percent, camionnette de plombier, si près du but, PNJ aimbot.
 - Total TikTok Sous la Surface inchangé : 13 clips + vidéo de 18 h = 14 sur 24 h glissantes.
 
 ## COMPTES (depuis le 16 déc.)

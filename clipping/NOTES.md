@@ -90,3 +90,8 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - GTA 27 si près du but 17:05 (471896677), GTA 28 PNJ aimbot 18:05 (471896742), GTA 29 trois étoiles 19:05 (471896800).
 - Épisode 3 utilisé en plus : 6916-6985, 11398-11447, 11598-11670.
 - 22 h 05 : NBA Indiana-Knicks soumis sur TikTok + Short YouTube _Ui5bAP70gs soumis par lien (201).
+
+## 16 déc., 23 h 15 : bilan et mise en conformité avec la nouvelle répartition
+- J'avais programmé à 20 h 46 et 21 h 49 des clips Replay Rush sans voir la décision de 20 h 40 (autre session). Passés en brouillon (réserve) : 17 déc. 21:05, 22:05, 23:05 ; 18 déc. 15:05, 16:05, 17:05, 18:05. Restent Replay Rush 17 déc. 17:00 + 20:05, 18 déc. 14:05 + 19:05.
+- 23 h 10 : GTA bijoux (TikTok Sous la Surface) soumis ; Short NBA Uoy0dEl_hyk soumis par lien (201).
+- Content Rewards : 22 soumissions, toutes « pending », 0 validée, 0 refusée. GTA 01 (TikTok Sous la Surface, 12 h 45) = 16 006 vues, au-dessus du seuil GTA de 10 000 (≈ 24 $ si validé à 1,50 $/1 000). NBA : 48 à 249 vues par clip (seuil 2 000). Replay Rush : 0 vue sur 5 clips. Spyro : 239, 259, 950 vues.
