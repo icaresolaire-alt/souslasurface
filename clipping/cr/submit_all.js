@@ -18,7 +18,7 @@ const MAP = [[/@primevideosportfr/i, '214bf1e1-be34-4cb0-be20-2fff2e2c9c35', 'NB
       for (const v of ((cand.data || {}).videos || [])) {
         if (!re.test(v.title || '') || done.has(v.postId)) continue;
         if (v.state !== 'eligible') continue;
-        const link = `https://www.tiktok.com/@${acc[v.accountId]}/video/${v.postId}`;
+        const link = v.platform === 'youtube' ? `https://www.youtube.com/shorts/${v.postId}` : v.platform === 'instagram' ? `https://www.instagram.com/reel/${v.postId}/` : `https://www.tiktok.com/@${acc[v.accountId]}/video/${v.postId}`;
         net = '';
         await p.getByRole('button', { name: /submit clip/i }).first().click(); await p.waitForTimeout(2500);
         await p.locator('input[type=url]').first().fill(link); await p.waitForTimeout(3000);
@@ -26,7 +26,7 @@ const MAP = [[/@primevideosportfr/i, '214bf1e1-be34-4cb0-be20-2fff2e2c9c35', 'NB
         await p.getByRole('button', { name: /^submit clip$/i }).last().click();
         for (let i = 0; i < 30 && !net; i++) await p.waitForTimeout(2000);
         const ok = /^2\d\d/.test(net);
-        console.log(ok ? 'OK' : 'ECHEC', name, acc[v.accountId], v.postId, (v.title || '').slice(0, 40), ok ? '' : net);
+        console.log(ok ? 'OK' : 'ECHEC', name, v.platform, acc[v.accountId], v.postId, (v.title || '').slice(0, 40), ok ? '' : net);
         if (ok) done.add(v.postId); else fails++;
         await p.goto('https://contentrewards.com/c/campaigns/' + camp, { waitUntil: 'networkidle', timeout: 45000 }).catch(() => {});
       }

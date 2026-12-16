@@ -8,6 +8,9 @@
   Le 17 déc. reste sur l'ancienne grille (9:05 et 17:00 déjà programmés + créneaux libres). Ne jamais poster le même clip sur les deux comptes (interdit par les campagnes).
 - Les deux comptes sont reliés à Content Rewards : autosubmit.js trouve le post quel que soit le compte.
 - Chaque compte a sa propre limite TikTok de 15 posts / 24 h.
+- **YouTube** (chaîne @solaireicare4109, reliée à Content Rewards le 16 déc. ; à relier à la marque Metricool 7503487) : chaque clip NBA est aussi publié en Short
+  (provider youtube, `"youtubeData": {"title": "<titre> #Shorts", "type": "short", "privacy": "public", "madeForKids": false, "category": "SPORTS"}`).
+  NBA et Spyro paient YouTube ; GTA (ArthurTV) ne paie que TikTok. submit_all.js gère les liens YouTube (youtube.com/shorts/ID).
 
 ## LIMITE TIKTOK (découverte le 16 déc. à 15 h)
 TikTok refuse les publications via l'API au-delà de **15 posts par 24 heures glissantes** sur le compte, vidéo Sous la Surface comprise
