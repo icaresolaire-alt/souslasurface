@@ -46,3 +46,5 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - 16 déc., créneaux de la demie : 12 h 30, 13 h 30, 14 h 30, 16 h 30 = Heat-Knicks 01 à 04. 17 h 30, 19 h 30, 20 h 30, 21 h 30, 22 h 30 = Pacers-Knicks 01 à 05. Journée du 16 complète (30 clips + 3 GTA). Prochaine étape : file du 17 déc.
 - Langue : NBA en français (exigé : contenu FR + 50 % de vues France). GTA et Spyro en anglais.
 - 17 déc. : 9 h, 10 h, 11 h, 12 h = Hawks-76ers (résumé n°7). Reste 12 h 30 à 23 h.
+- 16 déc. 15 h : limite TikTok atteinte (15 posts / 24 h). Clip de 15 h perdu. Réorganisation : SLS déplacée à 18 h 10, clips du soir gardés à 21 h 05, 22 h 05, 23 h 10, 13 autres clips passés en brouillon.
+- 17 déc. programmés : 09:05, 10:05, 11:05, 12:05 (Hawks-76ers), 12:35, 13:05, 13:35, 14:35 (Pistons-Celtics). Libres : 12:50, 14:05, 21:05, 22:05, 23:10 -> prendre dans les brouillons.

@@ -1,7 +1,18 @@
 # Boucle de clipping (demande du propriétaire, 16 déc. : « passer les journées à clipper »)
 
-Objectif : 2 clips par heure sur TikTok @sous.la.surface35, de 9 h à 23 h (Europe/Paris), à :00 et :30.
-Volume à augmenter quand les premiers clips sont validés et si les vues ne s'effondrent pas.
+## LIMITE TIKTOK (découverte le 16 déc. à 15 h)
+TikTok refuse les publications via l'API au-delà de **15 posts par 24 heures glissantes** sur le compte, vidéo Sous la Surface comprise
+(erreur Metricool : « too many posts via OpenAPI in the last 24 hours »). Un post refusé ne part pas du tout.
+=> **13 clips par jour au maximum** + la vidéo Sous la Surface (18 h), sur une grille FIXE identique chaque jour,
+pour que chaque créneau se libère 24 h plus tard au même moment.
+
+Grille quotidienne des clips (Europe/Paris) : 09:05, 10:05, 11:05, 12:05, 12:35, 12:50, 13:05, 13:35, 14:05, 14:35, 21:05, 22:05, 23:10.
+Rien entre 14:40 et 21:00 (la vidéo Sous la Surface part à 18 h ; le 16 déc. exceptionnellement à 18 h 10).
+Ne jamais ajouter un post hors grille sans recompter les publications des 24 h précédentes (getScheduledPosts + les publiés).
+Pour plus de volume : il faut un deuxième compte TikTok (chaque compte a sa propre limite).
+
+Clips en réserve (brouillons Metricool, draft=true) : les clips non publiés du 16 déc. Les reprogrammer sur les créneaux libres
+de la grille (draft=false + nouvelle date) avant d'en fabriquer de nouveaux. Le clip Harper « La finale démarre fort » (erreur du 16 à 15 h) est aussi à reprendre.
 
 ## À chaque réveil (toutes les 30 min, à :04 et :34)
 1. **Soumettre** tout post publié depuis moins de 30 min :
