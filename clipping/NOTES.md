@@ -101,3 +101,8 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Réserve restante : panneaux, saut raté, jet-ski, si près du but.
 - Reste à faire le 18 : les 6 créneaux NBA (nouveau résumé).
 - Le propriétaire avait promu (pub TikTok payante, ~10 €) le clip GTA 01 à 16 000 vues sans connaître la règle. Briefs NBA et Spyro : promotion payante interdite (bannissement Spyro). Brief GTA : muet, mais conditions générales 12.2. Ne jamais promouvoir sans accord écrit du support.
+
+## 17 déc., 0 h 45 : Sous la Surface 18 déc. complet
+- NBA résumé n°26 (Toronto-Detroit, NBA Cup) utilisé : 6 clips, TikTok + Short YouTube, 10:05 (472030503), 12:05 (472030597), 12:50 (472030628), 13:35 (472030695), 14:35 (472030742), 22:05 (472030817). Plan dans /root/clips/nba/p26.json.
+- Scores vérifiés à l'image : égalisation 95-95 à 1:58 du 4e quart ; Toronto repasse devant 103-102 en fin de match. Issue finale non vérifiée, donc pas utilisée.
+- Résumés NBA utilisés : 13, 1, 16, 30, 7, 8, 26. Suivant : 20 (Portland-Memphis).
