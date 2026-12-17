@@ -106,3 +106,11 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - NBA résumé n°26 (Toronto-Detroit, NBA Cup) utilisé : 6 clips, TikTok + Short YouTube, 10:05 (472030503), 12:05 (472030597), 12:50 (472030628), 13:35 (472030695), 14:35 (472030742), 22:05 (472030817). Plan dans /root/clips/nba/p26.json.
 - Scores vérifiés à l'image : égalisation 95-95 à 1:58 du 4e quart ; Toronto repasse devant 103-102 en fin de match. Issue finale non vérifiée, donc pas utilisée.
 - Résumés NBA utilisés : 13, 1, 16, 30, 7, 8, 26. Suivant : 20 (Portland-Memphis).
+
+## 17 déc., 3 h : grille du 19 déc. complète
+- Sous la Surface 19 déc. : GTA 09:05 deux étoiles pour rien (nouveau), 11:05 saut raté (réserve), 12:35 vol de la Futo (nouveau), 13:05 jet-ski (réserve), 14:05 Vice City à l'horizon (nouveau), 21:05 si près du but (réserve), 23:10 voiture de livraison (nouveau). NBA (TikTok + Short) : 10:05 Coward, 12:05 il reste en l'air, 12:50 Avdija, 13:35 Spencer à 3 points, 14:35 Spurs-Lakers dernier tir (ancien brouillon du 16), 22:05 Spencer sur une jambe.
+- Replay Rush 19 déc. : 14:05 panneaux (réserve), 19:05 700 quid de réparations (nouveau).
+- NBA résumé n°20 (Memphis à Portland, quart de finale NBA Cup) : 5 clips, scores vérifiés à l'image ; clip step back de Ty Jerome écarté (score incohérent avec le commentaire).
+- Épisode 3 utilisé en plus : 4676, 5882, 9958, 10850, 10926.
+- Réserve GTA vide. Brouillons NBA Sous la Surface restants : Castle connexion, Wemby insiste, Par-dessus, Dunk Indiana, Brunson-Towns.
+- Résumés NBA utilisés : 13, 1, 16, 30, 7, 8, 26, 20.
