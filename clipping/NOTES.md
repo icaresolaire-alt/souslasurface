@@ -121,3 +121,7 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Replay Rush 20 déc. : 14:05 capot perdu, 19:05 escalade.
 - À faire : NBA du 20 (10:05, 12:05, 12:50, 13:35, 14:35, 22:05) depuis un résumé non utilisé (25 Spurs-Warriors, 24, 23…).
 - Soumissions du 17 : chaîne de réveils (9:12, 10:12… 23:17). 9:05 GTA marais soumis (201).
+
+## 17 déc., 9 h 25 : grille du 20 déc. complète
+- NBA résumé n°25 (Warriors à San Antonio, NBA Cup, 123-85 vérifié à l'image) : 10:05 Wemby passeur (12-0), 12:05 coast-to-coast Vassell, 12:50 Bassey, 13:35 5e 3 points de Castle (79→82), 14:35 flotteur de Castle (84→86), 22:05 victoire de 38 points. TikTok + Short YouTube.
+- Résumés NBA utilisés : 13, 1, 16, 30, 7, 8, 26, 20, 25.
