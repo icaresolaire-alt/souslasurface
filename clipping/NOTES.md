@@ -114,3 +114,10 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Épisode 3 utilisé en plus : 4676, 5882, 9958, 10850, 10926.
 - Réserve GTA vide. Brouillons NBA Sous la Surface restants : Castle connexion, Wemby insiste, Par-dessus, Dunk Indiana, Brunson-Towns.
 - Résumés NBA utilisés : 13, 1, 16, 30, 7, 8, 26, 20.
+
+## 17 déc., 9 h 15 : grille GTA du 20 déc.
+- Épisode 4 GTA = youtube.com/watch?v=-cvyXSLgIYY (ep4.segs.json). Utilisé : 176, 1993, 2448, 2756, 5583, 6058, 6538, 6600. Épisode 3 : 4222 (réglage course de boue).
+- Sous la Surface 20 déc. GTA : 09:05 manœuvre des flics, 11:05 moto-cross raté, 12:35 « monte dans la voiture, Jason », 13:05 crasher moins, 14:05 2 étoiles avec le sniper, 21:05 recherché dans le port, 23:10 réglage course de boue.
+- Replay Rush 20 déc. : 14:05 capot perdu, 19:05 escalade.
+- À faire : NBA du 20 (10:05, 12:05, 12:50, 13:35, 14:35, 22:05) depuis un résumé non utilisé (25 Spurs-Warriors, 24, 23…).
+- Soumissions du 17 : chaîne de réveils (9:12, 10:12… 23:17). 9:05 GTA marais soumis (201).
