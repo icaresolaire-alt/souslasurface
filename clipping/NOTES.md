@@ -125,3 +125,9 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 ## 17 déc., 9 h 25 : grille du 20 déc. complète
 - NBA résumé n°25 (Warriors à San Antonio, NBA Cup, 123-85 vérifié à l'image) : 10:05 Wemby passeur (12-0), 12:05 coast-to-coast Vassell, 12:50 Bassey, 13:35 5e 3 points de Castle (79→82), 14:35 flotteur de Castle (84→86), 22:05 victoire de 38 points. TikTok + Short YouTube.
 - Résumés NBA utilisés : 13, 1, 16, 30, 7, 8, 26, 20, 25.
+
+## 18 déc., 1 h : GTA du 21 déc.
+- Épisode 5 = Rz4LBkjlOpo (ep5.segs.json). Utilisé : 320, 1499, 5276, 6478, 7320 (ep5_775 écarté : insulte raciale dans l'audio ; ep5_1673 écarté). Épisode 4 utilisé en plus : 895, 1136, 3598, 5700.
+- Sous la Surface 21 déc. GTA : 09:05 3 étoiles, 11:05 course moto, 12:35 bagarre 1 étoile, 13:05 sauvetage sur le pont, 14:05 Bandito, 21:05 sauvé du croco, 23:10 attaqué par un gang. Replay Rush : 14:05 tenue moquée, 19:05 croco et bateau.
+- Reste : NBA du 21 (6 créneaux).
+- Chaîne de soumissions du 18 programmée (9:12).
