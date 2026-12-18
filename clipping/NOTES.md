@@ -131,3 +131,8 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Sous la Surface 21 déc. GTA : 09:05 3 étoiles, 11:05 course moto, 12:35 bagarre 1 étoile, 13:05 sauvetage sur le pont, 14:05 Bandito, 21:05 sauvé du croco, 23:10 attaqué par un gang. Replay Rush : 14:05 tenue moquée, 19:05 croco et bateau.
 - Reste : NBA du 21 (6 créneaux).
 - Chaîne de soumissions du 18 programmée (9:12).
+
+## 18 déc., 2 h 45 : grille du 21 déc. complète
+- NBA résumé n°3 (Rockets à Denver, NBA Cup, 133-121 vérifié) : 10:05 Jokic passeur, 12:05 festival de Sengun, 13:35 Sengun bulldozer, 14:35 vol décisif de Braun (115-120), 22:05 Jokic 26 pts 11 passes. 12:50 : ancien brouillon « connexion Castle-Wembanyama ». Clip VanVleet-Thompson écarté (joueurs non vérifiables à l'image).
+- Résumés NBA utilisés : 13, 1, 16, 30, 7, 8, 26, 20, 25, 3.
+- Grilles complètes jusqu'au 21 déc.
