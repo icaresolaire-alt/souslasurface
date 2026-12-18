@@ -87,3 +87,6 @@ Uniquement des tags liés au contenu : les tags hors sujet sont du « bait posti
 Le compte YouTube relié sur Content Rewards (solaireicare4109) est souvent « unavailable, reason: quota » : les Shorts n'apparaissent alors pas dans candidate-videos et `submit_all.js` ne les voit pas.
 Après chaque Short publié : prendre `publicUrl` dans getScheduledPosts (Sous la Surface, réseau youtube) puis
 `cd /root/.cr && NODE_PATH=$(npm root -g) node submit_url.js <campagne> https://www.youtube.com/shorts/<id>` (vérifier `OK ... 201`). Testé : 201 pour 5cVDrTD4ub0.
+
+## Ordre des soumissions (18 déc.)
+Soumettre d'abord les Shorts YouTube publiés (submit_url.js, via getScheduledPosts), PUIS lancer submit_all.js avec réessais. Sinon les réessais TikTok (jusqu'à 6 min) font dépasser les 30 min pour le Short (Short de 12:50 perdu le 18 déc.).
