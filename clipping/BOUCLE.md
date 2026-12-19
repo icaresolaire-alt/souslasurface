@@ -1,5 +1,24 @@
 # Boucle de clipping (demande du propriétaire, 16 déc. : « passer les journées à clipper »)
 
+## DIVERSIFICATION (décision du propriétaire, 19 déc. ~17 h 30) : PRIORITAIRE sur tout ce qui suit
+« oui go et le deuxième compte Replay Rush on va le remplir à bloc ».
+- **Replay Rush à bloc** : grille de 14 créneaux (14:05, 15:05, 16:05, 17:05, 18:05, 19:05, 20:05, 21:05, 22:05, 23:05, 00:05, 01:05, 02:05, 03:05),
+  TikTok seul. La règle « 2 clips par jour » ci-dessous est ANNULÉE. Monter progressivement : en place au 19 déc. =
+  GTA 14:05 + 19:05, Dune 15:05, 17:05, 21:05, 23:05 (20 et 21 déc.), Dune 15:05 + 21:05 (22 déc.). Remplir les autres créneaux
+  avec de nouveaux clips GTA (playlist ArthurTV, jamais un clip déjà publié sur Sous la Surface) et Dune.
+- **Dune Awakening** (Clip Farm, campagne 2f60ac08-22f0-4143-ac1d-6c63083eb2d0, 1,50 $/1 000, jusqu'au 31 déc.) : Replay Rush SEULEMENT
+  (anglais ; brief : 50 % d'audience US/UK/CA/AU). Sources : /root/clips/dune (dossier Dropbox du brief). Règles : commencer sur un
+  moment fort (ver, ornithoptère, combat), jamais « free to play », pas de spoiler du film, film < 30 % du clip. Légende anglaise
+  OBLIGATOIRE avec « Now up to 50% off. Blood and Ice expansion free. » + @duneawakening + #DuneAwakening #BloodAndIce #DunePartThree.
+  Clips faits : clips/dune-01 à dune-10 (tous programmés 20-22 déc.). Soumettre avec autosubmit.js 2f60ac08-22f0-4143-ac1d-6c63083eb2d0.
+- **Call of Duty MW4 FR** (French Clipping, campagne 18496202-6029-4a29-a44c-9fc33678fcb9, rejointe le 19 déc., 1 $/1 000, min 3 000 vues) :
+  Sous la Surface, à la place de 3 NBA par jour (12:50, 13:35, 14:35 → CoD ; NBA garde 10:05, 12:05, 22:05).
+  Règles : sources fournies uniquement (Drive 1SKpOJVxksUGY7jHDzxdW6fjwfpKrq8bt ou t.me/sourcescod), texte à l'écran en français,
+  légende longue en français, **#Ad en PREMIER hashtag**, tag @callofdutyfr, pas de Mads Mikkelsen, pas de cadre TV, aucun son ajouté,
+  ne pas citer d'autres jeux, image positive du jeu. Paiement : enregistrement d'écran des statistiques TikTok à envoyer au chat support
+  dès 1 000 vues (étape MANUELLE du propriétaire).
+- **Atomic Heart : écartée** (brief : publication du 10 au 17 déc. seulement). Sources téléchargées dans /root/clips/atomic, inutiles.
+
 ## NOUVELLE RÉPARTITION (décision du propriétaire, 16 déc. 20 h 40) : PRIORITAIRE sur la suite
 Replay Rush fait 0 vue (compte neuf), Sous la Surface marche (GTA 01 : 12 000 vues). Donc :
 - **Sous la Surface TikTok = moitié GTA, moitié NBA** sur sa grille de 13 créneaux :
