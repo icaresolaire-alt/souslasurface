@@ -142,3 +142,8 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Sous la Surface 22 déc. GTA : 09:05 hélico et police, 11:05 deuxième à la course, 12:35 agression ratée, 13:05 barrages, 14:05 Growler, 21:05 direction cassée, 23:10 véhicule volé. Replay Rush : 14:05 trop rapide, 19:05 les flics restent.
 - Reste : NBA du 22 (6 créneaux). Chaîne de soumissions du 19 programmée (9:12).
 - Replay Rush progresse (1 180 / 646 / 594 vues) plus que les GTA de Sous la Surface (279 max) au 18 déc.
+
+## 19 déc., 2 h 45 : grille du 22 déc. complète
+- NBA résumé n°17 (Spurs à Memphis, demi-finale NBA Cup, 109-91 vérifié ; Wembanyama 33 pts vérifié à l'écran) : 10:05 Wemby 17 pts en 6 min (25-13), 12:05 la domination, 12:50 gros shoot de Vassell, 13:35 interception de Vassell (46-48), 14:35 premier contre de Wemby, 22:05 Spurs en finale.
+- Attention : clip 01 = 55,9 Mo (avertissement GitHub > 50 Mo). Pour les longs clips NBA (> 40 s), ajouter crf 23 / maxrate 9M.
+- Résumés NBA utilisés : 13, 1, 16, 30, 7, 8, 26, 20, 25, 3, 17.
