@@ -136,3 +136,9 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - NBA résumé n°3 (Rockets à Denver, NBA Cup, 133-121 vérifié) : 10:05 Jokic passeur, 12:05 festival de Sengun, 13:35 Sengun bulldozer, 14:35 vol décisif de Braun (115-120), 22:05 Jokic 26 pts 11 passes. 12:50 : ancien brouillon « connexion Castle-Wembanyama ». Clip VanVleet-Thompson écarté (joueurs non vérifiables à l'image).
 - Résumés NBA utilisés : 13, 1, 16, 30, 7, 8, 26, 20, 25, 3.
 - Grilles complètes jusqu'au 21 déc.
+
+## 19 déc., 1 h : GTA du 22 déc.
+- Épisode 6 = HEysxOAhcw4 (ep6.segs.json). Utilisé : 1982, 2159, 2215, 2656, 7229, 7439, 8150, 8401, 9891.
+- Sous la Surface 22 déc. GTA : 09:05 hélico et police, 11:05 deuxième à la course, 12:35 agression ratée, 13:05 barrages, 14:05 Growler, 21:05 direction cassée, 23:10 véhicule volé. Replay Rush : 14:05 trop rapide, 19:05 les flics restent.
+- Reste : NBA du 22 (6 créneaux). Chaîne de soumissions du 19 programmée (9:12).
+- Replay Rush progresse (1 180 / 646 / 594 vues) plus que les GTA de Sous la Surface (279 max) au 18 déc.
