@@ -1,5 +1,19 @@
 # Boucle de clipping (demande du propriétaire, 16 déc. : « passer les journées à clipper »)
 
+## AUTONOMIE SUR LES CAMPAGNES (décision du propriétaire, 20 déc.) : PRIORITAIRE
+« Si tu es en galère de clips, tu cherches une nouvelle campagne et tu remplis. Le but : ne jamais être à court de vidéos. »
+=> Plus besoin de demander avant de rejoindre une campagne. À CHAQUE réveil de 0 h 34, avant de fabriquer :
+1. Vérifier les nouvelles sources des campagnes actives : nouvel épisode ArthurTV (playlist GTA), nouveaux fichiers dans le dossier
+   Dropbox Dune (lien dans le brief Clip Farm), Drive CoD débloqué, nouveaux résumés NBA (clipro).
+2. Compter le stock : il faut au moins 2 jours d'avance de clips prêts sur les deux comptes. Sinon, chercher une campagne
+   (relancer scratchpad crall.js → campagnes.json), la rejoindre (/root/.cr/joinread2.js), lire le brief, télécharger les sources, produire.
+3. Critères pour rejoindre : sources fournies ; TikTok accepté ; langue et audience compatibles (Sous la Surface = français, Replay Rush = anglais
+   US/UK) ; période de publication encore ouverte (lire les dates du brief : cf. Atomic Heart) ; budget restant > 500 $ ; pas de compte dédié
+   exigé ; pas d'audience imposée hors France / pays anglophones. Thèmes cohérents : jeux vidéo, sport, divertissement.
+4. Garde-fous inchangés : jamais de promotion payante, pas de faux engagement, pas de commentaires/likes automatiques, règles de légende
+   du brief respectées à la lettre, jamais le même clip sur deux comptes, limite 15 posts / 24 h par compte.
+5. Noter chaque campagne rejointe dans NOTES.md et dans la notification du soir.
+
 ## DIVERSIFICATION (décision du propriétaire, 19 déc. ~17 h 30) : PRIORITAIRE sur tout ce qui suit
 « oui go et le deuxième compte Replay Rush on va le remplir à bloc ».
 - **Replay Rush à bloc** : grille de 14 créneaux (14:05, 15:05, 16:05, 17:05, 18:05, 19:05, 20:05, 21:05, 22:05, 23:05, 00:05, 01:05, 02:05, 03:05),
