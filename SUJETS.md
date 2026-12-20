@@ -86,7 +86,7 @@ Genre préféré : faits surprenants et intemporels. Pas d'actualité, sauf exce
 | 79 | Le paradoxe de Simpson : quand toutes les moyennes mentent | Maths | admissions de Berkeley 1973, calculs exacts | programmé (17 déc. 18 h, ep074) |
 | 80 | Pourquoi les prix finissent par 9 au supermarché mais pas chez le luxe | Argent | prix ronds et image de qualité (études marketing), attention à ne pas refaire l'ep 9,99 € | publié (18 déc. 18 h, ep075, angle : le prix rond) |
 | 81 | Comment un phare se reconnaît la nuit | Mer | rythmes de feux propres à chaque phare, lentille de Fresnel 1823, portée en milles | programmé (19 déc. 18 h, ep076 ; angle : compter les éclats et chronométrer, Créac'h 2 éclats/10 s) |
-| 82 | Pourquoi le chargeur de ton téléphone ralentit à 80 % | Tech | charge en deux phases (courant constant puis tension constante) des batteries lithium-ion | à faire |
+| 82 | Pourquoi le chargeur de ton téléphone ralentit à 80 % | Tech | charge en deux phases (courant constant puis tension constante) des batteries lithium-ion | programmé (20 déc. 18 h, ep077 ; angle : les 20 derniers % plus longs que les 80 premiers) |
 | 83 | L'effet spectateur : plus on est nombreux, moins on aide | Psychologie | Darley et Latané 1968, affaire Kitty Genovese à nuancer (récit exagéré) ; pas de drame comme accroche | à faire |
 | 84 | Pourquoi les yeux rouges sur les photos | Science | flash réfléchi par la rétine vascularisée, pupille dilatée, anti-yeux rouges par pré-flash | à faire |
 | 85 | Pourquoi les crayons à papier n'ont jamais contenu de plomb | Histoire | graphite de Borrowdale (XVIe s.), mine graphite et argile (Conté 1795) | à faire |
