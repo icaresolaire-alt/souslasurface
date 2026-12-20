@@ -147,3 +147,11 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - NBA résumé n°17 (Spurs à Memphis, demi-finale NBA Cup, 109-91 vérifié ; Wembanyama 33 pts vérifié à l'écran) : 10:05 Wemby 17 pts en 6 min (25-13), 12:05 la domination, 12:50 gros shoot de Vassell, 13:35 interception de Vassell (46-48), 14:35 premier contre de Wemby, 22:05 Spurs en finale.
 - Attention : clip 01 = 55,9 Mo (avertissement GitHub > 50 Mo). Pour les longs clips NBA (> 40 s), ajouter crf 23 / maxrate 9M.
 - Résumés NBA utilisés : 13, 1, 16, 30, 7, 8, 26, 20, 25, 3, 17.
+
+## 20 déc., 1 h 25 : diversification, grille du 23 déc. complète
+- Dune Awakening (Replay Rush) : dune-01 à dune-10 programmés 20-22 déc. (19 déc. 17 h) ; dune-11 à 16 faits cette nuit. Sources : /root/clips/dune.
+- Épisode 7 GTA = pw09rh5YDtc (ep7.segs.json, ep7.txt). Utilisé : 385, 462, 500, 950, 1250, 1315, 1408, 1935, 2020, 2120, 2238, 2740, 3050, 3410, 3980, 4495, 4555 (tous). Écartés : fracking (homme qui brûle), Halifax nu (6300-7000).
+- NBA résumé n°5 (Spurs à Dallas, quart de finale NBA Cup ; 34-33 fin du 1er QT, 73-61, 108-108 vérifiés à l'image). Issue finale non vérifiée, pas utilisée. Résumés utilisés : 13, 1, 16, 30, 7, 8, 26, 20, 25, 3, 17, 5 (6 = même match que 5).
+- Sous la Surface 23 déc. : GTA 09:05 auto-stoppeur, 11:05 de 6e à 1er, 12:35 photo sur le pont, 13:05 trois étoiles pour 6K, 14:05 braquage propre, 21:05 tout ça pour 2 étoiles, 23:10 doucement mais sûrement ; NBA (TikTok + Short) 10:05 Gafford, 12:05 Flagg au buzzer, 14:35 Wemby à 3 pts, 22:05 108 partout ; CoD 12:50 site secret, 13:35 chambre forte (pas de 3e clip CoD : NBA garde 14:35).
+- Replay Rush 22 déc. ajoutés : 17:05 dune-16 zone de glace, 23:05 GTA 78. Replay Rush 23 déc. (14 créneaux) : 14:05 GTA 62, 15:05 dune-11, 16:05 GTA 63, 17:05 dune-13, 18:05 GTA 66, 19:05 GTA 68, 20:05 dune-12, 21:05 GTA 69, 22:05 dune-14, 23:05 GTA 70, 24 déc. 00:05 GTA 72, 01:05 dune-15, 02:05 GTA 74, 03:05 GTA 75.
+- CoD : Drive toujours bloqué (quota Google) à 1 h. Réserve vide en GTA ep7 et Dune (toutes les sources Dune utiles employées, reste « Landsraad Explained » 7 min et FCDA accolades).

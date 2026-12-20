@@ -19,6 +19,8 @@
   dès 1 000 vues (étape MANUELLE du propriétaire).
 - CoD : clips faits clips/cod-01-site-secret et cod-02-chambre-forte (non programmés). Les autres vidéos du Drive étaient bloquées le 19 déc.
   (quota Google dépassé) : retenter `gdown <id> -O <nom>` avec /root/clips/cod/ids.tsv, 15 s entre deux. Premiers créneaux CoD : 23 déc.
+- **Grilles faites (20 déc. 1 h 25)** : 23 déc. complet sur les deux comptes (voir NOTES). Chaînes de soumissions des 22 et 23 déc. :
+  inclure Replay Rush 17:05 et 23:05 le 22, et pour le 23 TOUS les créneaux Replay Rush jusqu'au 24 déc. 03:05 (réveils 00:12, 01:12, 02:12, 03:12).
 - **À faire au réveil de 0 h 34** : (1) chaîne de soumissions du 20 déc. AVEC les clips Dune de Replay Rush (15:05, 17:05, 21:05, 23:05) ;
   (2) grille du 23 déc. : Sous la Surface NBA 3 + CoD 3 + GTA 7 ; Replay Rush jusqu'à 14 (GTA nouveaux + Dune nouveaux) ;
   (3) retenter le Drive CoD.
