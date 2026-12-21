@@ -155,3 +155,15 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Sous la Surface 23 déc. : GTA 09:05 auto-stoppeur, 11:05 de 6e à 1er, 12:35 photo sur le pont, 13:05 trois étoiles pour 6K, 14:05 braquage propre, 21:05 tout ça pour 2 étoiles, 23:10 doucement mais sûrement ; NBA (TikTok + Short) 10:05 Gafford, 12:05 Flagg au buzzer, 14:35 Wemby à 3 pts, 22:05 108 partout ; CoD 12:50 site secret, 13:35 chambre forte (pas de 3e clip CoD : NBA garde 14:35).
 - Replay Rush 22 déc. ajoutés : 17:05 dune-16 zone de glace, 23:05 GTA 78. Replay Rush 23 déc. (14 créneaux) : 14:05 GTA 62, 15:05 dune-11, 16:05 GTA 63, 17:05 dune-13, 18:05 GTA 66, 19:05 GTA 68, 20:05 dune-12, 21:05 GTA 69, 22:05 dune-14, 23:05 GTA 70, 24 déc. 00:05 GTA 72, 01:05 dune-15, 02:05 GTA 74, 03:05 GTA 75.
 - CoD : Drive toujours bloqué (quota Google) à 1 h. Réserve vide en GTA ep7 et Dune (toutes les sources Dune utiles employées, reste « Landsraad Explained » 7 min et FCDA accolades).
+
+## 21 déc., 1 h 40 : grille du 24 déc. complète + nouvelle campagne MCOC
+- Sources vérifiées : pas d'épisode 8 ArthurTV (dernier : E7, absent de la playlist de la campagne mais sur la chaîne) ; Dropbox Dune inchangé ; Drive CoD toujours bloqué.
+- Campagnes rejointes : **Marvel Contest of Champions** (BloxClips, a6a8334d-0430-4f01-bf53-cc6abef7068d, 2 $/1 000, min 2 $, ~2 000 $ restants) pour Replay Rush.
+  Règles : anglais, compte gaming, uniquement les vidéos de footage.bloxclips.com/mcoc-campaign (JSON : files.bloxclips.com/camp/mcoc-campaign.json, fichiers sur files.bloxclips.com/o/...), reposts autorisés avec notre propre accroche à l'écran, « MCOC » + #mcoc ou #marvelcontestofchampions, ne pas taguer @marvelchampions, son d'origine, pas de PvP, pas d'insulte, 15 s mini. 18 clips faits (clips/mcoc-01 à 18), submit_all les reconnaît (#mcoc).
+  Aussi rejointe mais NON utilisée : Reach TFUE Fortnite (cf35a4d1) — son brief interdit les montages et légendes faits par IA : à ne pas utiliser.
+- Épisode 2 GTA utilisé en plus : 13310, 13765, 14115, 15425, 15695, 16235, 19795, 20645, 20735, 20865, 21270, 21405, 21900, 21995, 22435 (gta-79 à 95 ; 92 en réserve). Reste de l'épisode 2 avant 12500 et l'épisode 3 pour la suite.
+- NBA résumé n°2 (Pacers à Philadelphie ; 10-7, 56-55, 82-73, 102-111 vérifiés) : 4 clips. Résumés utilisés : 13, 1, 16, 30, 7, 8, 26, 20, 25, 3, 17, 5, 2.
+- Dune 17-20 faits (Landsraad, accolades) : sources Dune épuisées.
+- 24 déc. Sous la Surface : GTA 09:05, 11:05, 12:35, 12:50, 13:05, 13:35, 14:05, 21:05, 23:10 ; NBA 10:05, 12:05, 14:35, 22:05.
+  Replay Rush : 14:05 GTA, 15:05 Dune, 16:05 MCOC, 17:05 GTA, 18:05 MCOC, 19:05 GTA, 20:05 Dune, 21:05 MCOC, 22:05 GTA, 23:05 Dune, 25 déc. 00:05 MCOC, 01:05 GTA, 02:05 Dune, 03:05 MCOC.
+- Stock restant : MCOC 13 clips (01, 05, 06, 08, 09, 10, 12, 13, 14, 15, 16, 17, 18), GTA 92.

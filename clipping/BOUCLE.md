@@ -14,6 +14,8 @@
    du brief respectées à la lettre, jamais le même clip sur deux comptes, limite 15 posts / 24 h par compte.
 5. Noter chaque campagne rejointe dans NOTES.md et dans la notification du soir.
 
+- MCOC rejointe le 21 déc. (Replay Rush, voir NOTES) ; ne jamais utiliser les campagnes Reach (IA interdite).
+
 ## DIVERSIFICATION (décision du propriétaire, 19 déc. ~17 h 30) : PRIORITAIRE sur tout ce qui suit
 « oui go et le deuxième compte Replay Rush on va le remplir à bloc ».
 - **Replay Rush à bloc** : grille de 14 créneaux (14:05, 15:05, 16:05, 17:05, 18:05, 19:05, 20:05, 21:05, 22:05, 23:05, 00:05, 01:05, 02:05, 03:05),
