@@ -167,3 +167,11 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - 24 déc. Sous la Surface : GTA 09:05, 11:05, 12:35, 12:50, 13:05, 13:35, 14:05, 21:05, 23:10 ; NBA 10:05, 12:05, 14:35, 22:05.
   Replay Rush : 14:05 GTA, 15:05 Dune, 16:05 MCOC, 17:05 GTA, 18:05 MCOC, 19:05 GTA, 20:05 Dune, 21:05 MCOC, 22:05 GTA, 23:05 Dune, 25 déc. 00:05 MCOC, 01:05 GTA, 02:05 Dune, 03:05 MCOC.
 - Stock restant : MCOC 13 clips (01, 05, 06, 08, 09, 10, 12, 13, 14, 15, 16, 17, 18), GTA 92.
+
+## 22 déc., 1 h 10 : grille du 25 déc. faite
+- Sources : rien de neuf (pas d'épisode 8 ArthurTV ; MCOC json du 18 déc., 31 fichiers ; Dune inchangé ; Drive CoD bloqué).
+- Sous la Surface 25 déc. (12 clips + vidéo de 18 h ; 22:05 laissé vide faute de 4e clip NBA vérifiable) : GTA 09:05 gaufres, 11:05 mauvais saut, 12:35 la banque dit non, 12:50 GTA 92, 13:05 Lucia libre, 13:35 voleuse naturelle, 14:05 masques, 21:05 arrivée trop rapide, 23:10 survécu ; NBA 10:05 Pritchard au buzzer (32-23), 12:05 Tatum au buzzer (62-45), 14:35 +20 (65-45).
+- NBA résumé n°10 (Celtics à Atlanta, demi-finale NBA Cup). Résumés utilisés : 13, 1, 16, 30, 7, 8, 26, 20, 25, 3, 17, 5, 2, 10 (11 et 12 = même match).
+- Replay Rush 25 déc. : 13 MCOC (14:05 → 26 déc. 02:05). 03:05 vide.
+- GTA utilisés : ép. 2 335, 5930, 8035, 11145 ; ép. 3 1590, 2460, 6150, 12540 (gta-96 à 103). Écartés (drogue, vulgarité, peu d'action) : ep2_3985, ep3_1160, 2005, 9300, 13085.
+- **STOCK VIDE après le 25 déc.** (MCOC épuisé, GTA ép. 2-3 restants surtout dialogues). Réveil du 23 déc. : rejoindre AU MOINS une nouvelle campagne conforme (jeux vidéo, anglais pour Replay Rush ; ou campagne française/sport pour Sous la Surface) avant de faire la grille du 26.
