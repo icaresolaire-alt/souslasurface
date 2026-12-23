@@ -15,6 +15,13 @@
 5. Noter chaque campagne rejointe dans NOTES.md et dans la notification du soir.
 
 - MCOC rejointe le 21 déc. (Replay Rush, voir NOTES) ; ne jamais utiliser les campagnes Reach (IA interdite).
+- **CoD MW4 DMZ (anglais)** rejointe le 23 déc. (Clipping Culture, a3402d4f-c615-4805-b5b4-b00fa3572d99, 2 $/1 000 TikTok, min 2 $) pour Replay Rush.
+  Brief (Google Doc 1LhtSYZsSGGC6MP5sC8DTcWL98KEcewjrgpjgf49teXg) : footage officiel DMZ uniquement (dossier MediaSilo du brief inaccessible d'ici :
+  API 404 ; on utilise les vidéos DMZ de la chaîne YouTube officielle Call of Duty, /root/clips/dmz), anglais, texte à l'écran obligatoire
+  (lignes du brief ou proches), légende avec @callofduty puis **#Ad seul en premier hashtag** + 3 hashtags DMZ max (#DMZ #MW4DMZ #ModernWarfare4),
+  pas de musique ajoutée, pas de logo ajouté, couper ESRB / cartes de fin / « Early Access » / précommande, ne pas appeler « gameplay » une bande-annonce,
+  pas de faits inventés, likes visibles, post en ligne 30 jours minimum, même vidéo jamais sur deux comptes ni plus de 5 fois.
+  Clips faits : clips/dmz-01 à 16 (11 et 14 en réserve). Soumission : marqueur #DMZ (submit_all.js à jour).
 
 ## DIVERSIFICATION (décision du propriétaire, 19 déc. ~17 h 30) : PRIORITAIRE sur tout ce qui suit
 « oui go et le deuxième compte Replay Rush on va le remplir à bloc ».

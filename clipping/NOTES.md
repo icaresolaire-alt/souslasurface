@@ -175,3 +175,12 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Replay Rush 25 déc. : 13 MCOC (14:05 → 26 déc. 02:05). 03:05 vide.
 - GTA utilisés : ép. 2 335, 5930, 8035, 11145 ; ép. 3 1590, 2460, 6150, 12540 (gta-96 à 103). Écartés (drogue, vulgarité, peu d'action) : ep2_3985, ep3_1160, 2005, 9300, 13085.
 - **STOCK VIDE après le 25 déc.** (MCOC épuisé, GTA ép. 2-3 restants surtout dialogues). Réveil du 23 déc. : rejoindre AU MOINS une nouvelle campagne conforme (jeux vidéo, anglais pour Replay Rush ; ou campagne française/sport pour Sous la Surface) avant de faire la grille du 26.
+
+## 23 déc., 1 h 45 : nouvelle campagne CoD DMZ, Replay Rush du 26 déc. complet
+- Sources vérifiées : pas d'épisode 8 ArthurTV (dernier E7) ; NBA : résumés 19 (Hawks-Pistons) et 30 (Pacers-Knicks) jamais utilisés, téléchargés (h19.mp4, h30.mp4).
+- Campagne rejointe : **Call of Duty MW4 DMZ** (Clipping Culture, a3402d4f, anglais, 2 $/1 000, 11 500 $ restants) pour Replay Rush. Règles dans BOUCLE.md.
+  Le dossier MediaSilo du brief ne s'ouvre pas d'ici : footage pris sur la chaîne YouTube officielle Call of Duty (6 bandes-annonces DMZ : SV5vKAAkQkQ,
+  ivVCmP9I_Lo, 3SDjdkTp4HI, DLGc9WYbIyE, bIqyYMTN0aA, jJ35S0s1Gtw), narration vérifiée sans gros mot. 16 clips (dmz-01 à 16, commit 7c2b58b).
+- Replay Rush : 26 déc. 03:05 dmz-01 (trou comblé) ; 26 déc. 14:05 → 27 déc. 02:05 : dmz 04, 08, 02, 13, 03, 10, 05, 15, 09, 12, 06, 16, 07. 27 déc. 03:05 vide. Réserve : dmz-11, dmz-14.
+- **Reste à faire** : Sous la Surface 26 déc. (13 créneaux) et 25 déc. 22:05. Prévu : NBA résumé 19 (4 clips + 1 pour le 25 à 22:05), NBA résumé 30, GTA ép. 1-3 restants.
+- Chaîne de soumissions du 23 déc. programmée (09:12 → 24 déc. 03:12), avec le mapping DMZ.
