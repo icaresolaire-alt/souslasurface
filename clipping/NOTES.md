@@ -184,3 +184,9 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Replay Rush : 26 déc. 03:05 dmz-01 (trou comblé) ; 26 déc. 14:05 → 27 déc. 02:05 : dmz 04, 08, 02, 13, 03, 10, 05, 15, 09, 12, 06, 16, 07. 27 déc. 03:05 vide. Réserve : dmz-11, dmz-14.
 - **Reste à faire** : Sous la Surface 26 déc. (13 créneaux) et 25 déc. 22:05. Prévu : NBA résumé 19 (4 clips + 1 pour le 25 à 22:05), NBA résumé 30, GTA ép. 1-3 restants.
 - Chaîne de soumissions du 23 déc. programmée (09:12 → 24 déc. 03:12), avec le mapping DMZ.
+
+## 23 déc., 15 h 20 : campagne Dune FERMÉE aux soumissions
+- Clip Farm a fermé Dune Awakening Wave 2 aux nouveaux clips (« Submissions closed » ; les clips déjà soumis restent examinés et continuent de compter). Le Dune de 15:05 (Replay Rush) n'a pas pu être soumis.
+- Replay Rush 23 déc. 17:05 : Dune remplacé par dmz-11 (backpack). Posts Dune restants (non payés, gardés comme simple contenu en attendant mieux) : 23 déc. 20:05, 22:05 ; 24 déc. 01:05, 15:05, 20:05, 23:05 ; 25 déc. 02:05. À REMPLACER par des clips de campagnes payantes dès que possible (boucle de 0 h 34).
+- ATTENTION doublons : dmz-13 (facility) et dmz-14 (vault) viennent de la même bande-annonce que cod-01 (site secret) et cod-02 (chambre forte) publiés sur Sous la Surface : NE JAMAIS les publier. dmz-13 du 26 déc. 17:05 passé en brouillon : créneau Replay Rush 26 déc. 17:05 à remplir.
+- Pour les prochains clips DMZ : vérifier qu'aucune vidéo source n'a déjà servi pour CoD FR (Drive du brief FR = mêmes bandes-annonces officielles en VF).
