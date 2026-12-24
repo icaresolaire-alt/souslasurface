@@ -199,3 +199,7 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
   27 déc. 14:05 → 28 déc. 03:05 : sth 03, 14, 07, 16, 04, 13, 18, 06, 15, 19, 11, 20, 22, 17. Reste Dune non payé : aucun.
 - Soumission STH : marqueur @sth_game (submit_all.js à jour).
 - Reste : grille Sous la Surface du 26 déc. + 25 déc. 22:05 (NBA 19/30 + GTA), puis Sous la Surface 27 déc.
+- 24 déc. 1 h 50 : NBA résumé n°19 (Hawks-Pistons, Atlanta gagne 107-97 vérifié à l'image ; ATTENTION scorebug : DET à gauche, ATL à droite). 5 clips nba-atl-det-01 à 05 (commit def09f6) :
+  25 déc. 22:05 (01), 26 déc. 10:05 (02), 12:05 (03), 14:35 (04), 22:05 (05). TikTok + Short. Résumés utilisés : 13, 1, 16, 30, 7, 8, 26, 20, 25, 3, 17, 5, 2, 10, 19 → TOUS les matchs de l'index sont utilisés (27 = 19).
+- RESTE Sous la Surface 26 déc. : 9 créneaux GTA/autre (09:05, 11:05, 12:35, 12:50, 13:05, 13:35, 14:05, 21:05, 23:10) + toute la journée du 27.
+  À faire à la boucle du 25 déc. 0 h 34 : GTA (ép. 1-3 restants, ou épisode 8 s'il sort), relancer clipro.js pour de nouveaux résumés NBA, chercher une campagne FRANÇAISE (ou compatible Sous la Surface) avec du footage fourni.
