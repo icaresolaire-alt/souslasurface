@@ -190,3 +190,12 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Replay Rush 23 déc. 17:05 : Dune remplacé par dmz-11 (backpack). Posts Dune restants (non payés, gardés comme simple contenu en attendant mieux) : 23 déc. 20:05, 22:05 ; 24 déc. 01:05, 15:05, 20:05, 23:05 ; 25 déc. 02:05. À REMPLACER par des clips de campagnes payantes dès que possible (boucle de 0 h 34).
 - ATTENTION doublons : dmz-13 (facility) et dmz-14 (vault) viennent de la même bande-annonce que cod-01 (site secret) et cod-02 (chambre forte) publiés sur Sous la Surface : NE JAMAIS les publier. dmz-13 du 26 déc. 17:05 passé en brouillon : créneau Replay Rush 26 déc. 17:05 à remplir.
 - Pour les prochains clips DMZ : vérifier qu'aucune vidéo source n'a déjà servi pour CoD FR (Drive du brief FR = mêmes bandes-annonces officielles en VF).
+
+## 24 déc., 1 h 30 : nouvelle campagne SEGA STRANGER THAN HEAVEN, Replay Rush rempli jusqu'au 28 déc. 03:05
+- Sources : pas d'E8 ArthurTV ; MCOC json reconstruit le 22 déc. (31 fichiers, rien de neuf) ; chaîne Call of Duty : rien de neuf côté DMZ (doc « From The Ward Ep. 7 » 5VVW6Z6fZcY possible).
+- Campagnes rejointes : SEGA STH Prologue Demo (a41d2260, utilisée) et SEGA STH Minami Story Trailer (aa0b3e29, non utilisée). Règles dans BOUCLE.md.
+- 22 clips sth faits, 21 gardés (sth-21 écarté : gros mots ; sth-08 en réserve). Commit 86c9dc0.
+- Replay Rush : Dune non payés remplacés par STH : 24 déc. 15:05 sth-01, 20:05 sth-09, 23:05 sth-05 ; 25 déc. 02:05 sth-12. 26 déc. 17:05 sth-02. 27 déc. 03:05 sth-10.
+  27 déc. 14:05 → 28 déc. 03:05 : sth 03, 14, 07, 16, 04, 13, 18, 06, 15, 19, 11, 20, 22, 17. Reste Dune non payé : aucun.
+- Soumission STH : marqueur @sth_game (submit_all.js à jour).
+- Reste : grille Sous la Surface du 26 déc. + 25 déc. 22:05 (NBA 19/30 + GTA), puis Sous la Surface 27 déc.

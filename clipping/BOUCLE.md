@@ -15,6 +15,12 @@
 5. Noter chaque campagne rejointe dans NOTES.md et dans la notification du soir.
 
 - MCOC rejointe le 21 déc. (Replay Rush, voir NOTES) ; ne jamais utiliser les campagnes Reach (IA interdite).
+- **SEGA STRANGER THAN HEAVEN Prologue Demo** rejointe le 24 déc. (Clipping Culture, a41d2260-f9c7-4af3-9c69-a6cc9b13ce91, 2 $/1 000, vues USA seulement) pour Replay Rush.
+  Brief : Google Doc 1uyaq6AcVkZTM2FdmrRWK0B7K-BPXb5X8Xxo2Fc9l3Ig. Footage UNIQUEMENT du dossier Frame.io du brief (f.io/TyinWUba → /root/clips/sth, 720p ;
+  manifest.tsv). Légende EXACTE : « Play the STRANGER THAN HEAVEN Prologue Demo now on XBOX Series X|S or PlayStation 5 and carry over your save to the full game
+  launching January 15th, 2027. » puis @sth_game puis #Ad (+3 hashtags du jeu max). Logo STH obligatoire à l'écran (logo_trim.png, script scratchpad sth_render.py),
+  texte à l'écran obligatoire (phrases du brief ou même sens), pas de musique ajoutée, pas de gros mots (sth-21 écarté), anglais.
+  Aussi rejointe (non utilisée) : SEGA STH Minami Story Trailer aa0b3e29 (légende « Pre-order or Wishlist… », vues US/CA).
 - **CoD MW4 DMZ (anglais)** rejointe le 23 déc. (Clipping Culture, a3402d4f-c615-4805-b5b4-b00fa3572d99, 2 $/1 000 TikTok, min 2 $) pour Replay Rush.
   Brief (Google Doc 1LhtSYZsSGGC6MP5sC8DTcWL98KEcewjrgpjgf49teXg) : footage officiel DMZ uniquement (dossier MediaSilo du brief inaccessible d'ici :
   API 404 ; on utilise les vidéos DMZ de la chaîne YouTube officielle Call of Duty, /root/clips/dmz), anglais, texte à l'écran obligatoire

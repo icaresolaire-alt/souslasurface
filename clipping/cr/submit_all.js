@@ -1,7 +1,7 @@
 // Soumet tous les posts « eligible » des comptes reliés, chacun sur sa campagne selon la mention dans la légende.
 // usage : node submit_all.js [minutes d'attente max, défaut 20]  -> boucle chaque minute tant que des posts récents ne sont pas encore visibles
 const { chromium } = require('playwright');
-const MAP = [[/@primevideosportfr/i, '214bf1e1-be34-4cb0-be20-2fff2e2c9c35', 'NBA'], [/@arthurtvlive/i, '6e9ca548-f36c-42c2-abc0-61f89b4b53ba', 'GTA'], [/@spyro/i, 'c984f91a-b831-4be3-a2f6-fb50def82e1c', 'Spyro'], [/@duneawakening/i, '2f60ac08-22f0-4143-ac1d-6c63083eb2d0', 'Dune'], [/@callofdutyfr/i, '18496202-6029-4a29-a44c-9fc33678fcb9', 'CoD'], [/#DMZ\b/,'a3402d4f-c615-4805-b5b4-b00fa3572d99','DMZ'],[/#mcoc\b/i, 'a6a8334d-0430-4f01-bf53-cc6abef7068d', 'MCOC']];
+const MAP = [[/@primevideosportfr/i, '214bf1e1-be34-4cb0-be20-2fff2e2c9c35', 'NBA'], [/@arthurtvlive/i, '6e9ca548-f36c-42c2-abc0-61f89b4b53ba', 'GTA'], [/@spyro/i, 'c984f91a-b831-4be3-a2f6-fb50def82e1c', 'Spyro'], [/@duneawakening/i, '2f60ac08-22f0-4143-ac1d-6c63083eb2d0', 'Dune'], [/@callofdutyfr/i, '18496202-6029-4a29-a44c-9fc33678fcb9', 'CoD'], [/@sth_game/i,'a41d2260-f9c7-4af3-9c69-a6cc9b13ce91','STH'],[/#DMZ\b/,'a3402d4f-c615-4805-b5b4-b00fa3572d99','DMZ'],[/#mcoc\b/i, 'a6a8334d-0430-4f01-bf53-cc6abef7068d', 'MCOC']];
 (async () => {
   const deadline = Date.now() + (+(process.argv[2] || 20)) * 60000;
   const b = await chromium.launch(); const ctx = await b.newContext({ storageState: 'state.json', viewport: { width: 1280, height: 1400 } });
