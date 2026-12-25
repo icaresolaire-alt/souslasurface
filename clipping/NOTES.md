@@ -203,3 +203,12 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
   25 déc. 22:05 (01), 26 déc. 10:05 (02), 12:05 (03), 14:35 (04), 22:05 (05). TikTok + Short. Résumés utilisés : 13, 1, 16, 30, 7, 8, 26, 20, 25, 3, 17, 5, 2, 10, 19 → TOUS les matchs de l'index sont utilisés (27 = 19).
 - RESTE Sous la Surface 26 déc. : 9 créneaux GTA/autre (09:05, 11:05, 12:35, 12:50, 13:05, 13:35, 14:05, 21:05, 23:10) + toute la journée du 27.
   À faire à la boucle du 25 déc. 0 h 34 : GTA (ép. 1-3 restants, ou épisode 8 s'il sort), relancer clipro.js pour de nouveaux résumés NBA, chercher une campagne FRANÇAISE (ou compatible Sous la Surface) avec du footage fourni.
+
+## 25 déc., 2 h 15 : Sous la Surface 26 déc. complet, 27 déc. à 8/13
+- Sources : NBA : la page Notion du brief ne montre aucun nouveau résumé (9 liens, tous déjà connus) ; pas d'E8 ArthurTV.
+- GTA ép. 2 (segments déjà téléchargés, jamais utilisés) : gta-104 à 111 (7400, 2386, 4540, 9580, 2310, 12100, 2460, 3280). Commit 9610928.
+- GTA ép. 6 (HEysxOAhcw4) nouveaux : 1080, 1440, 1800, 2430, 8820, 9630, 10350, 10710, 10890 → gta-112 à 120. Commit 6d4f2fc. Écartés : 2970 (tuerie), 3150 (chien), 10530, 11070 (violence), 3960 (drogue).
+- Sous la Surface 26 déc. : 09:05 104, 11:05 105, 12:35 106, 12:50 107, 13:05 108, 13:35 109, 14:05 110, 21:05 111, 23:10 115 (+ NBA 10:05, 12:05, 14:35, 22:05) → COMPLET.
+- Sous la Surface 27 déc. : 09:05 112, 11:05 114, 12:35 116, 13:05 117, 13:35 113, 14:05 118, 21:05 119, 23:10 120. VIDES : 10:05, 12:05, 12:50, 14:35, 22:05.
+- Reste en GTA ép. 6 : beaucoup de moments non utilisés (épisode de 3 h 30) ; ép. 5 aussi (9 utilisés sur 2 h 45). Repérage : mots-clés dans epN.segs.json, fenêtres de 90 s, exclure les moments listés ici.
+- Pendant les rendus, les soumissions Playwright peuvent dépasser le délai : mettre clip.py/ffmpeg en pause (kill -STOP) pendant la soumission.
