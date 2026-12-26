@@ -212,3 +212,16 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Sous la Surface 27 déc. : 09:05 112, 11:05 114, 12:35 116, 13:05 117, 13:35 113, 14:05 118, 21:05 119, 23:10 120. VIDES : 10:05, 12:05, 12:50, 14:35, 22:05.
 - Reste en GTA ép. 6 : beaucoup de moments non utilisés (épisode de 3 h 30) ; ép. 5 aussi (9 utilisés sur 2 h 45). Repérage : mots-clés dans epN.segs.json, fenêtres de 90 s, exclure les moments listés ici.
 - Pendant les rendus, les soumissions Playwright peuvent dépasser le délai : mettre clip.py/ffmpeg en pause (kill -STOP) pendant la soumission.
+
+## 26 déc., 0 h 34 : Sous la Surface 27 et 28 déc. complets, Replay Rush rempli jusqu'au 29 déc. 03:05
+- Bilan 25 déc. 23:17 : 246 soumissions, toutes « pending » (0 validée, 0 refusée), ~44 400 vues cumulées. ArthurTV : toujours pas de réponse.
+- subs.js écrit subs.json dans le scratchpad (pas dans /root/.cr) : copier après coup.
+- Campagnes : scan de 224 campagnes, aucune nouvelle campagne française avec footage (seule nouveauté « FR » : Content Rewards Talking-Head UGC, hors sujet). Rien rejoint.
+- GTA ép. 5 (Rz4LBkjlOpo) nouveaux : 9360, 4800, 8730, 6900, 5490, 6180, 9750, 8520, 7740, 150, 3240, 7470. Ép. 6 nouveaux : 11220, 3390, 10110, 9270, 5700, 5490, 9480.
+  Écartés : ep6_6060 (insulte raciale), ep6_6960 (drogue), ep6_4530 (rien), ep6_5190, 6270, 8970, 11850 (non téléchargés : contenu). → gta-121 à 139.
+- STH : sth-23 à 35 (nouvelles fenêtres des mêmes vidéos Frame.io), transcription vérifiée (audio japonais, aucun juron). Réserve STH : aucune (sth-08 utilisé).
+- Sous la Surface 27 déc. : 10:05 121, 12:05 125, 12:50 126, 14:35 124, 22:05 122 → COMPLET.
+- Sous la Surface 28 déc. : 09:05 129, 10:05 138, 11:05 127, 12:05 131, 12:35 123, 12:50 132, 13:05 128, 13:35 133, 14:05 135, 14:35 130, 21:05 134, 22:05 139, 23:10 136 → COMPLET (pas de NBA : aucun nouveau résumé). Réserve : gta-137.
+- Replay Rush 28 déc. 14:05 → 29 déc. 03:05 : sth 23, 27, 25, 30, 33, 24, 28, 26, 31, 34, 29, 32, 35, 08 → COMPLET.
+- Prochaine boucle (27 déc. 0 h 34) : SLS 29 déc. et RR 29 déc. 14:05 → 30 déc. 03:05. Stock STH épuisé côté fenêtres évidentes (reste : Reunite_With_Orpheus 0-120, Beigoma 0-35, Knife game 0-35, fight 80-105) ; envisager DMZ (nouvelles bandes-annonces officielles) ou une nouvelle campagne jeu vidéo pour Replay Rush. GTA ép. 5/6 : encore des moments (scanner segs.json).
+- Les boucles d'attente `while pgrep -f ...` dans un `bash -c` se détectent elles-mêmes : lancer les rendus directement.
