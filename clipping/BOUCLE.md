@@ -21,7 +21,7 @@
   launching January 15th, 2027. » puis @sth_game puis #Ad (+3 hashtags du jeu max). Logo STH obligatoire à l'écran (logo_trim.png, script scratchpad sth_render.py),
   texte à l'écran obligatoire (phrases du brief ou même sens), pas de musique ajoutée, pas de gros mots (sth-21 écarté), anglais.
   Aussi rejointe (non utilisée) : SEGA STH Minami Story Trailer aa0b3e29 (légende « Pre-order or Wishlist… », vues US/CA).
-- **CoD MW4 DMZ (anglais)** rejointe le 23 déc. (Clipping Culture, a3402d4f-c615-4805-b5b4-b00fa3572d99, 2 $/1 000 TikTok, min 2 $) pour Replay Rush.
+- **CoD MW4 DMZ (anglais) — EN PAUSE depuis le 26 déc. (budget épuisé), ne plus publier** rejointe le 23 déc. (Clipping Culture, a3402d4f-c615-4805-b5b4-b00fa3572d99, 2 $/1 000 TikTok, min 2 $) pour Replay Rush.
   Brief (Google Doc 1LhtSYZsSGGC6MP5sC8DTcWL98KEcewjrgpjgf49teXg) : footage officiel DMZ uniquement (dossier MediaSilo du brief inaccessible d'ici :
   API 404 ; on utilise les vidéos DMZ de la chaîne YouTube officielle Call of Duty, /root/clips/dmz), anglais, texte à l'écran obligatoire
   (lignes du brief ou proches), légende avec @callofduty puis **#Ad seul en premier hashtag** + 3 hashtags DMZ max (#DMZ #MW4DMZ #ModernWarfare4),

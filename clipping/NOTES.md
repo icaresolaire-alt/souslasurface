@@ -225,3 +225,9 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Replay Rush 28 déc. 14:05 → 29 déc. 03:05 : sth 23, 27, 25, 30, 33, 24, 28, 26, 31, 34, 29, 32, 35, 08 → COMPLET.
 - Prochaine boucle (27 déc. 0 h 34) : SLS 29 déc. et RR 29 déc. 14:05 → 30 déc. 03:05. Stock STH épuisé côté fenêtres évidentes (reste : Reunite_With_Orpheus 0-120, Beigoma 0-35, Knife game 0-35, fight 80-105) ; envisager DMZ (nouvelles bandes-annonces officielles) ou une nouvelle campagne jeu vidéo pour Replay Rush. GTA ép. 5/6 : encore des moments (scanner segs.json).
 - Les boucles d'attente `while pgrep -f ...` dans un `bash -c` se détectent elles-mêmes : lancer les rendus directement.
+
+## 26 déc., 3 h 15 : campagne CoD DMZ EN PAUSE (budget épuisé)
+- « Out of budget since Dec 26 » : le DMZ de Replay Rush 26 déc. 03:05 n'a pas pu être soumis (bouton désactivé). Ne plus publier de DMZ tant que la campagne n'est pas relancée.
+- Les 12 posts DMZ du 26 déc. 14:05 → 27 déc. 02:05 remplacés (updateScheduledPost) par sth 36, 40, 38, 41, 45, 42, 46, 43, 47, 44, 48, 49 (commit 5b1f80f). Écartés : sth-37 (« dipshits »), sth-39 (« shit »).
+- MCOC presque plein (164 $ restants) : plus de MCOC à prévoir. Actives : GTA, NBA, SEGA STH.
+- Fenêtres STH restantes : quasi rien (NK 40-60, 100-120 ; WS 140-150). Pour Replay Rush 29 déc. : trouver une NOUVELLE campagne jeu vidéo anglophone (ou du nouveau footage STH / Minami aa0b3e29).
