@@ -231,3 +231,17 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - Les 12 posts DMZ du 26 déc. 14:05 → 27 déc. 02:05 remplacés (updateScheduledPost) par sth 36, 40, 38, 41, 45, 42, 46, 43, 47, 44, 48, 49 (commit 5b1f80f). Écartés : sth-37 (« dipshits »), sth-39 (« shit »).
 - MCOC presque plein (164 $ restants) : plus de MCOC à prévoir. Actives : GTA, NBA, SEGA STH.
 - Fenêtres STH restantes : quasi rien (NK 40-60, 100-120 ; WS 140-150). Pour Replay Rush 29 déc. : trouver une NOUVELLE campagne jeu vidéo anglophone (ou du nouveau footage STH / Minami aa0b3e29).
+
+## 27 déc., 0 h 34 : SLS 29 déc. (12/13), RR 29 déc. (9/14), campagnes Minami et Foltyn
+- Chaîne de soumissions du 27 déc. programmée (09:12 → 28 déc. 03:12).
+- Campagne **SEGA STH Minami Story Trailer** (aa0b3e29-0080-42c8-9e0d-a1cce1d3a738, déjà rejointe, 36 774 $ restants, 2,40 $/1 000 vues US/CA) désormais UTILISÉE.
+  Footage : bande-annonce officielle SEGA « Act 3: Minami Story Trailer » (YouTube d8Vvxufpbp0, /root/clips/minami/minami.mp4, 197 s, audio japonais).
+  Légende EXACTE : « Pre-order or Wishlist STRANGER THAN HEAVEN now for XBOX Series/Game Pass/Cloud/PC PlayStation 5 or Steam and play on January 15th. » + @sth_game + #Ad (+ #StrangerThanHeaven #SEGA #RGG). Logo STH à l'écran. 
+  Soumission : marqueur « Pre-order or Wishlist » → aa0b3e29 (à tester AVANT @sth_game ; submit_all.js à jour).
+  Clips min-01 à min-07 (tout le trailer utilisé, pas d'autre footage Minami).
+- Rejoint aussi **GTA 6 x Foltyn** (Clipping Hall of Fame, 9e1b1db7-348a-4818-897e-3baf9590a71e, 1,50 $/1 000 TikTok, min 30 $, « Any GTA 6 Content from Foltyn »). NON UTILISÉ : le brief Google Doc (1Ty8QZVEyLbMRrT0X9doqrSs2DLACPbEEa3GGtRdsYzo) n'a pas pu être lu d'ici (lecture bloquée) → règles de légende inconnues ; ne rien publier tant que le propriétaire ne l'a pas transmis.
+- Autres pistes vues (non rejointes) : Caylus GTA 6 (f7ccafae, mêmes conditions/brief), Bloxi Elliot (a849c31f) et SSundee (210d2118) Roblox. CoD FR (18496202) a encore 3 296 $ : utilisable sur SLS SANS reprendre les bandes-annonces déjà publiées sur Replay Rush (DMZ).
+- GTA nouveaux : ép. 6 11700, 12360, 120, 11490, 7680, 4110, 4770 ; ép. 5 4410, 4980, 9090, 1050 → gta-140 à 150. Écartés : ep6_5910 (rien), ep6_12690 (f-word, rien), ep5_2400 (« terroriste »), ep5_5760, ep5_3390 et ep5_6630 (pub caritative/dialogue).
+- SLS 29 déc. : 09:05 142, 10:05 144, 11:05 140, 12:05 145, 12:35 141, 13:05 143, 13:35 148, 14:05 137, 14:35 147, 21:05 150, 22:05 146, 23:10 149. VIDE : 12:50.
+- RR 29 déc. : 14:05 min-01, 15:05 sth-50, 16:05 min-02, 17:05 min-03, 18:05 sth-51, 19:05 min-04, 20:05 min-05, 21:05 min-06, 22:05 min-07. VIDES : 23:05, 00:05, 01:05, 02:05, 03:05.
+- Stock STH Prologue : épuisé (sth-37/39 gros mots). Prochaine boucle : RR 30 déc. entier + 5 trous du 29 → il faut une nouvelle source (Foltyn si brief reçu, ou une autre campagne jeu vidéo dont le brief est lisible sur la page Content Rewards).
