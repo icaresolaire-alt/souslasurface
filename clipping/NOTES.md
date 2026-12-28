@@ -245,3 +245,15 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - SLS 29 déc. : 09:05 142, 10:05 144, 11:05 140, 12:05 145, 12:35 141, 13:05 143, 13:35 148, 14:05 137, 14:35 147, 21:05 150, 22:05 146, 23:10 149. VIDE : 12:50.
 - RR 29 déc. : 14:05 min-01, 15:05 sth-50, 16:05 min-02, 17:05 min-03, 18:05 sth-51, 19:05 min-04, 20:05 min-05, 21:05 min-06, 22:05 min-07. VIDES : 23:05, 00:05, 01:05, 02:05, 03:05.
 - Stock STH Prologue : épuisé (sth-37/39 gros mots). Prochaine boucle : RR 30 déc. entier + 5 trous du 29 → il faut une nouvelle source (Foltyn si brief reçu, ou une autre campagne jeu vidéo dont le brief est lisible sur la page Content Rewards).
+
+## 28 déc., 0 h 34 : nouvelle campagne LoL x Coinbase, SLS 30 déc. (10/13), RR 29-30 déc.
+- Chaîne de soumissions du 28 déc. programmée (09:12 → 29 déc. 03:12).
+- Campagne rejointe : **COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball** (ClipHaus, 736e22e1-bc63-4ff7-b6d2-679db5414744, 1 $/1 000 vues, min 1,50 $, max 150 $, budget ~9 760 $).
+  Brief (Notion, lisible) : footage UNIQUEMENT du dossier Dropbox de la campagne (/root/clips/lol/src, 27 vidéos : 2 parties Mundo Dodgeball, récap Coinbase, « sub drops » de streamers pendant les Worlds) ; garder le branding Coinbase visible ; 9:16 ; ≥ 7 s ; pas de conseil financier ni de promesse crypto ; rester sur LoL.
+  Légende : « #ad » EN TÊTE + @coinbase + #coinbase + la phrase exacte « League of Legends Mundo Dodgeball Coinbase Dr. Mundo LoL ». Le brief demande aussi un géotag ville/région : impossible via Metricool sur TikTok (risque de refus, signalé au propriétaire). Audience visée : ≥ 40 % US.
+  Soumission : marqueur @coinbase → 736e22e1 (submit_all.js à jour).
+  Clips lol-01 à lol-14 (commit 2fa7dd4) ; transcriptions vérifiées (pas de gros mots). Restant non utilisé dans le dossier : vidéos 2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 15, 17, 19, 20, 21, 23, 24, 25 (voir src/).
+- RR : 29 déc. 23:05 lol-01, 30 déc. 00:05 lol-07, 01:05 lol-09, 02:05 lol-12, 03:05 lol-13 ; 30 déc. 14:05 lol-02, 15:05 lol-05, 16:05 lol-08, 17:05 lol-03, 18:05 lol-11, 19:05 lol-06, 20:05 lol-04, 21:05 lol-10, 22:05 lol-14. VIDES : 30 déc. 23:05 → 31 déc. 03:05.
+- GTA nouveaux : ép. 1 (-cANokMgpBc) 9990 ; ép. 2 10200, 11940, 12720 ; ép. 3 12870, 13590, 4980, 5310 ; ép. 4 7470, 510 → gta-151 à 160. Écartés : ep1_11220, ep1_2910 (bavardage), ep2_15060 (propos déplacés), ep4_6750 (remarque ethnique).
+- SLS 30 déc. : 09:05 151, 10:05 153, 11:05 152, 12:05 155, 12:35 156, 13:05 157, 14:05 158, 21:05 159, 22:05 154, 23:10 160. VIDES : 30 déc. 12:50, 13:35, 14:35 ; 29 déc. 12:50.
+- Stock GTA ArthurTV : presque épuisé (ép. 1-7 très exploités). Pistes : nouvel épisode ArthurTV (E8 ?), campagne CoD FR (18496202, 3 296 $) pour SLS avec des extraits NON publiés sur Replay Rush, Caylus GTA 6 (même brief illisible que Foltyn).
