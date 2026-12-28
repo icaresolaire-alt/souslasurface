@@ -145,3 +145,5 @@ Après chaque Short publié : prendre `publicUrl` dans getScheduledPosts (Sous l
 
 ## Ordre des soumissions (18 déc.)
 Soumettre d'abord les Shorts YouTube publiés (submit_url.js, via getScheduledPosts), PUIS lancer submit_all.js avec réessais. Sinon les réessais TikTok (jusqu'à 6 min) font dépasser les 30 min pour le Short (Short de 12:50 perdu le 18 déc.).
+
+- **COINBASE x LEAGUE OF LEGENDS Mundo Dodgeball** (anglais, Replay Rush) rejointe le 28 déc. : 736e22e1-bc63-4ff7-b6d2-679db5414744. Légende : « #ad » en tête, @coinbase, #coinbase et la phrase exacte « League of Legends Mundo Dodgeball Coinbase Dr. Mundo LoL ». Footage uniquement du dossier Dropbox de la campagne (/root/clips/lol/src), branding Coinbase visible, pas de conseil financier. Soumission : marqueur @coinbase.
