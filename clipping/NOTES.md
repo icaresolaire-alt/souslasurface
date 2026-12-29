@@ -267,3 +267,7 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - RR : 30 déc. 23:05 lol-17 ; 31 déc. 00:05 lol-19, 01:05 lol-15, 02:05 lol-21, 03:05 lol-24 ; 31 déc. 14:05 lol-18, 15:05 lol-16, 16:05 lol-20, 17:05 lol-22, 18:05 lol-23, 19:05 lol-25, 20:05 lol-26, 21:05 lol-27, 22:05 lol-28. VIDES : 31 déc. 23:05 → 1er janv. 03:05 (5 créneaux).
 - Dossier LoL ÉPUISÉ (toutes les vidéos utilisées). Stock GTA ArthurTV : il reste peu de fenêtres propres (scan31.py). Prochaine boucle : SLS 1er janv. (13) et RR 1er janv. + 5 trous → nouvelle campagne nécessaire. Pistes vues au scan du 29 déc. : Bullseye Basketball (map Fortnite, 78767c21, 537 $ restants), Clash x HOH (sport US, f0ae8d65). Le reste : musique, crypto, IA, beauté (non adaptés).
 - Astuce soumission : quand Metricool affiche AWAITING_CONFIRMATION, l'ID dans detailedStatus n'est PAS l'ID final de la vidéo (422) ; attendre PUBLISHED et prendre publicUrl.
+
+## 29 déc., 23:17 : bilan + correctif LoL
+- Bilan : 357 soumissions (+27), toutes pending, ~51 800 vues. Minami : 7 soumis. LoL Coinbase : 1er soumis ce soir.
+- La campagne LoL Coinbase affiche une étape « Hold to confirm » (maintenir 1 s) avant le formulaire : submit_url.js la gère désormais (sinon timeout sur input[type=url]).
