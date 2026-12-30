@@ -271,3 +271,13 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 ## 29 déc., 23:17 : bilan + correctif LoL
 - Bilan : 357 soumissions (+27), toutes pending, ~51 800 vues. Minami : 7 soumis. LoL Coinbase : 1er soumis ce soir.
 - La campagne LoL Coinbase affiche une étape « Hold to confirm » (maintenir 1 s) avant le formulaire : submit_url.js la gère désormais (sinon timeout sur input[type=url]).
+
+## 30 déc., 0 h 34 : SLS 1er janv. complet, RR 1er janv. presque vide
+- Chaîne de soumissions du 30 déc. programmée (09:12 → 31 déc. 03:12).
+- Pas d'E8 ArthurTV. Nouvelles fenêtres GTA → gta-178 à 193 (commit 59f6141), sauf gta-187 écarté (sous-titres du jeu avec f-word + contexte club de strip-tease). Fenêtres : ep1 4350 (46-88), 5310, 3930 (26-66) ; ep2 4860 (23-84), 930 (35-90) ; ep3 6420 (29-73), 4470 (33-90), 2340 (42-90) ; ep4 7620 (17-62), 390, 1650 (26-58) ; ep6 300 ; ep7 3840 (0-33), 3210 (39-80), 630.
+  Écartés : ep1_6360, ep2_19080 (jurons), ep2_11700 (f-word, commentaires), ep5_8940 (doublon thème conteneurs + f-word), ep5_2280 (cinématique seule).
+  Stock GTA ArthurTV : il ne reste quasiment plus de fenêtres propres (scan31.py ne donne plus que des moments faibles).
+- SLS 1er janv. : 09:05 178, 10:05 181, 11:05 179, 12:05 183, 12:35 182, 12:50 184, 13:05 185, 13:35 186, 14:05 188, 14:35 190, 21:05 193, 22:05 192, 23:10 189 → COMPLET.
+- RR : 31 déc. 23:05 gta-180, 1er janv. 00:05 gta-191 (GTA, clips jamais publiés sur SLS). VIDES : 1er janv. 01:05, 02:05, 03:05 et 1er janv. 14:05 → 2 janv. 03:05 (17 créneaux).
+- Campagnes examinées pour RR (rejointes pour lire le brief) : TrollHeim: Gnomes (ClipUp, 8d3ea365, 2 $/1k T1) et LOADOUT Roblox (BloxClips, fb653d6c), BrettLiftsXP Fortnite (954cf1f2). Toutes ont leurs règles et/ou le footage dans un Google Doc / Google Drive : illisibles d'ici (ne pas contourner). BrettLiftsXP exige en plus une bannière Drive et une capture vidéo des statistiques depuis l'app (impossible). → Rien publié sur ces campagnes.
+- joinread.js : 'networkidle' expire ; utiliser scratchpad/joinread_dc.js (domcontentloaded + 9 s, sortie joined_new.json).
