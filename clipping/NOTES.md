@@ -290,3 +290,12 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - RR 1er janv. : 01:05 gta-207, 02:05 gta-208. VIDES : 1er janv. 03:05 et 14:05 → 2 janv. 03:05 (15 créneaux).
 - Campagnes examinées (rejointes) : Elliot « 1 Pro vs 9 Hunters » (a849c31f) exige un compte entièrement aux couleurs d'ElliotVR → impossible ; GTA 6 Music (Placements 40046522, presque pleine) → brief Google Doc. Nouvelles : Bad Taste (food show), Pips (jouer soi-même), Minecraft lyric (musique) → non adaptées.
 - À partir du 3 janv., SLS n'a plus de stock non plus : sans nouvelle source (E8 ArthurTV, brief lisible, ou consigne du propriétaire), les grilles resteront vides.
+
+## 1er janv. 0:34
+- Soumissions du 31 déc. : toutes OK (201). Bilan 23:17 : 411 soumissions, toutes « pending / tracking », 56 460 vues cumulées. ArthurTV : pas de réponse (message du 23 déc.).
+- Pas d'E8 ArthurTV (dernière vidéo GTA : E7 pw09rh5YDtc ; la dernière vidéo de la chaîne est Planet Zoo 2).
+- Scan des campagnes CR (221 pages) : aucune campagne gaming exploitable. Examinées :
+  - Popcons (bfc4b24e, rejointe) : guidelines et footage sur Google Docs/Drive, illisibles d'ici ; audience US. Inutilisable.
+  - AURIX232 « GTA 6 » (24403a47) et Swizztech « Vodka Only » GTA VI (d5db90ee) : campagnes musique, son officiel TikTok obligatoire (impossible via Metricool), budget AURIX presque épuisé (129 $).
+  - Le reste : musique, UGC face cam, beauté, IA, trading, Roblox (ForgeGUI : outil IA), Beast Games (audience UK).
+- Grilles : SLS rempli jusqu'au 2 janv. ; SLS 3 janv. vide ; RR 1er janv. 03:05 et 14:05 → 2 janv. 03:05 vides. Il faut une consigne du propriétaire (brief lisible, nouvelle source ou campagne).
