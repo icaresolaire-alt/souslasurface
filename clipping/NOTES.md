@@ -281,3 +281,12 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
 - RR : 31 déc. 23:05 gta-180, 1er janv. 00:05 gta-191 (GTA, clips jamais publiés sur SLS). VIDES : 1er janv. 01:05, 02:05, 03:05 et 1er janv. 14:05 → 2 janv. 03:05 (17 créneaux).
 - Campagnes examinées pour RR (rejointes pour lire le brief) : TrollHeim: Gnomes (ClipUp, 8d3ea365, 2 $/1k T1) et LOADOUT Roblox (BloxClips, fb653d6c), BrettLiftsXP Fortnite (954cf1f2). Toutes ont leurs règles et/ou le footage dans un Google Doc / Google Drive : illisibles d'ici (ne pas contourner). BrettLiftsXP exige en plus une bannière Drive et une capture vidéo des statistiques depuis l'app (impossible). → Rien publié sur ces campagnes.
 - joinread.js : 'networkidle' expire ; utiliser scratchpad/joinread_dc.js (domcontentloaded + 9 s, sortie joined_new.json).
+
+## 31 déc., 0 h 34 : SLS 2 janv. complet, RR toujours en manque
+- Chaîne de soumissions du 31 déc. programmée (09:12 → 1er janv. 03:12). Bilan 30 déc. : 384 soumissions, toutes pending, ~54 000 vues.
+- Toujours pas d'E8 ArthurTV. Dernières fenêtres GTA → gta-194 à 208 (commit ecdfc84) : ep1 4470, 6510, 3510 (0-45) ; ep2 8400 (0-62) ; ep3 10140 (45-88), 6690 ; ep4 1770 (14-87), 7200 (0-64), 6240 ; ep5 7920 (0-57) ; ep6 7560, 11370 (55.5-87) ; ep7 2610, 1560, 1710.
+  Écartés : ep2_19980 (« woke agenda »), ep4_7350 (jurons), ep5_6330 (cinématique). Le scan ne donne plus que des moments très faibles : stock GTA ArthurTV ÉPUISÉ en pratique.
+- SLS 2 janv. : 09:05 194, 10:05 196, 11:05 202, 12:05 197, 12:35 198, 12:50 199, 13:05 201, 13:35 200, 14:05 204, 14:35 205, 21:05 206, 22:05 195, 23:10 203 → COMPLET.
+- RR 1er janv. : 01:05 gta-207, 02:05 gta-208. VIDES : 1er janv. 03:05 et 14:05 → 2 janv. 03:05 (15 créneaux).
+- Campagnes examinées (rejointes) : Elliot « 1 Pro vs 9 Hunters » (a849c31f) exige un compte entièrement aux couleurs d'ElliotVR → impossible ; GTA 6 Music (Placements 40046522, presque pleine) → brief Google Doc. Nouvelles : Bad Taste (food show), Pips (jouer soi-même), Minecraft lyric (musique) → non adaptées.
+- À partir du 3 janv., SLS n'a plus de stock non plus : sans nouvelle source (E8 ArthurTV, brief lisible, ou consigne du propriétaire), les grilles resteront vides.
