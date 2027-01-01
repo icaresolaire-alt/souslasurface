@@ -299,3 +299,12 @@ Fiches des campagnes déjà lues : `/root/.cr/camps/*.json` (26 sur 200 ; liste 
   - AURIX232 « GTA 6 » (24403a47) et Swizztech « Vodka Only » GTA VI (d5db90ee) : campagnes musique, son officiel TikTok obligatoire (impossible via Metricool), budget AURIX presque épuisé (129 $).
   - Le reste : musique, UGC face cam, beauté, IA, trading, Roblox (ForgeGUI : outil IA), Beast Games (audience UK).
 - Grilles : SLS rempli jusqu'au 2 janv. ; SLS 3 janv. vide ; RR 1er janv. 03:05 et 14:05 → 2 janv. 03:05 vides. Il faut une consigne du propriétaire (brief lisible, nouvelle source ou campagne).
+
+## 2 janv. 0:34
+- 1er janv. : toutes les soumissions OK (201). Bilan 23:17 : 427 soumissions, toutes en attente, 58 864 vues. ArthurTV : pas de réponse.
+- Pas d'E8 ArthurTV.
+- Nouveau scan CR complet (223 pages, sans erreur, timeout 580 s) : rien d'exploitable.
+  - CSLand (f1b86935) et Highstack (5bdc4837) : catégorie « Gambling » (streams de jeux d'argent), écartées sans accord du propriétaire.
+  - Throw Crates For Blasters (Roblox) : gameplay personnel obligatoire ; Avengers Doomsday (76ab0c80) : son imposé, 0,30 $/1 000 vues.
+  - Le reste : musique, UGC, IA, concours de vues.
+- Grilles : SLS complet le 2 janv. ; SLS 3 janv. et RR (jusqu'à nouvel ordre) vides.
