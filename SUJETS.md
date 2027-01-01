@@ -98,7 +98,7 @@ Genre préféré : faits surprenants et intemporels. Pas d'actualité, sauf exce
 | 91 | Pourquoi les feux de circulation sont rouge et vert | Histoire | signaux ferroviaires, Londres 1868, longueurs d'onde | publié le 29 déc. (ep086) |
 | 92 | Combien de personnes pour que deux aient le même nombre de cheveux | Maths | principe des tiroirs, environ 100 000 à 150 000 cheveux par tête | programmé (30 déc. 18 h, ep087 ; 90 000 à 150 000 cheveux, borne 1 million, Paris 2 113 705 hab. => au moins 3, Leurechon 1622, Terre => au moins 8 000) |
 | 93 | La malédiction du vainqueur : gagner une enchère peut te faire perdre | Argent | Capen, Clapp et Campbell 1971, Thaler 1988 | publié le 31 déc. (ep088) |
-| 94 | Pourquoi le canal de Panama a besoin d'eau douce | Mer | écluses, lac Gatún, volume d'eau par passage ; carte du monde obligatoire | à faire |
+| 94 | Pourquoi le canal de Panama a besoin d'eau douce | Mer | écluses, lac Gatún, volume d'eau par passage ; carte du monde obligatoire | publié (1er janv. 2027 18 h, ep089) |
 | 95 | Pourquoi une photo envoyée dix fois devient floue | Tech | compression JPEG avec perte, blocs de 8 × 8 pixels | à faire |
 | 96 | Pourquoi le temps semble passer plus vite en vieillissant | Psychologie | hypothèses (proportion, nouveauté), résultats d'études nuancés | à faire |
 | 97 | Pourquoi le ciel est noir la nuit alors qu'il y a des milliards d'étoiles (paradoxe d'Olbers) | Science | âge fini de l'Univers, vitesse de la lumière, expansion | à faire |
